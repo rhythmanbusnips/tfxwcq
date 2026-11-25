@@ -1,0 +1,14 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+config:
+  MD010:
+    code_blocks: false
+  MD013: false
+  MD033:
+    allowed_elements:
+      - img
+  MD041: false
+  MD060: false
+gitignore: true
+ignores:
+  - cmd/documentation/sub_templates/contributors.tmpl
+  - vendor/**

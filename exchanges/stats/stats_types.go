@@ -1,0 +1,24 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+package stats
+
+import (
+	"sync"
+
+	"github.com/thrasher-corp/gocryptotrader/currency"
+	"github.com/thrasher-corp/gocryptotrader/exchanges/asset"
+)
+
+var (
+	// items holds stat items
+	items     []Item
+	statMutex sync.Mutex
+)
+
+// Item holds various fields for storing currency pair stats
+type Item struct {
+	Exchange  string
+	Pair      currency.Pair
+	AssetType asset.Item
+	Price     float64
+	Volume    float64
+}

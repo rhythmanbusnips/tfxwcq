@@ -1,0 +1,5442 @@
+{
+ "routes": {
+  "/api/v2/account_balances/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "available": "90.00",
+       "currency": "usd",
+       "reserved": "10.00",
+       "total": "100.00"
+      },
+      {
+       "available": "1.25000000",
+       "currency": "btc",
+       "reserved": "0.25000000",
+       "total": "1.50000000"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/account_balances/btc/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "available": "1.25000000",
+      "currency": "btc",
+      "reserved": "0.25000000",
+      "total": "1.50000000"
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/account_order_data/": {
+   "POST": [
+    {
+     "bodyParams": "market=BTC%2FUSD-PERP&order_source=orderbook&since_id=019f4ac8-1234-abcd-af00-3e9012000020",
+     "data": [
+      {
+       "data": {
+        "activation_price": "49000.00",
+        "amount": 0.5,
+        "amount_at_create": "1.0",
+        "amount_str": "0.5",
+        "amount_traded": "0",
+        "client_order_id": "my-order-123",
+        "datetime": "1643698765",
+        "id": 1458532827766786,
+        "id_str": "1458532827766786",
+        "is_liquidation": false,
+        "microtimestamp": "1643698765000000",
+        "order_subtype": 22,
+        "order_type": 1,
+        "orig_order_id": 1458532827766700,
+        "price": 50000,
+        "price_str": "50000.00",
+        "reduce_only": true,
+        "stop_price": "48000.00",
+        "trade_account_id": 0,
+        "trailing_delta": 50
+       },
+       "event": "order_replaced",
+       "event_id": "019f4ac8-1234-abcd-af00-3e9012000021",
+       "order_source": "orderbook",
+       "trade_account_id": 0
+      }
+     ],
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/adjust_position_collateral/": {
+   "POST": [
+    {
+     "bodyParams": "new_amount=12.5&position_id=1234567890",
+     "data": null,
+     "headers": {
+      "Content-Type": [
+       "application/json"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/btc_address/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "address": "bc1qk0jareu4jytc0cfrhr5wgshsq8282awpavfahc"
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/btc_unconfirmed/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "address": "bc1qk0jareu4jytc0cfrhr5wgshsq8282awpavfahc",
+       "amount": "0.00100000",
+       "confirmations": 1
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/btc_withdrawal/": {
+   "POST": [
+    {
+     "bodyParams": "address=bc1qk0jareu4jytc0cfrhr5wgshsq8282awpavfahc&amount=0.001&network=bitcoin",
+     "data": {
+      "id": 1
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    },
+    {
+     "bodyParams": "address=bc1qk0jareu4jytc0cfrhr5wgshsq8282awpavfahc&amount=0.002&beneficiary_info=%7B%22retail_info%22%3A%7B%22first_name%22%3A%22John%22%2C%22last_name%22%3A%22Doe%22%7D%7D&beneficiary_thirdparty=True&originator_info=%7B%22corporate_info%22%3A%7B%22company_name%22%3A%22Good+company%22%2C%22lei%22%3A%225493001KJTIIGC8Y1R12%22%7D%7D&vasp_uuid=48feffe5-a5d0-44fe-bf4c-734e7d721249",
+     "data": {
+      "id": 3
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/buy/btcusd-perp/": {
+   "POST": [
+    {
+     "bodyParams": "amount=0.01&leverage=5&margin_mode=ISOLATED&price=20000",
+     "data": {
+      "amount": "0.01000",
+      "datetime": "2022-01-31 14:43:15.796000",
+      "id": "1234123412341241",
+      "leverage": "5",
+      "margin_mode": "ISOLATED",
+      "market": "BTC/USD-PERP",
+      "price": "20000",
+      "subtype": "LIMIT",
+      "type": "0"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    },
+    {
+     "bodyParams": "amount=0.01&leverage=2&margin_mode=CROSS&price=21000&stop_price=20500&subtype=TAKE_PROFIT_LIMIT&trigger=LAST_TRADED_PRICE",
+     "data": {
+      "amount": "0.01000",
+      "datetime": "2022-01-31 14:43:15.796000",
+      "id": "1234123412341244",
+      "leverage": "2",
+      "margin_mode": "CROSS",
+      "market": "BTC/USD-PERP",
+      "price": "21000",
+      "stop_price": "20500",
+      "subtype": "TAKE_PROFIT_LIMIT",
+      "trigger": "LAST_TRADED_PRICE",
+      "type": "0"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    },
+    {
+     "bodyParams": "activation_price=19000&amount=0.01&ioc_order=True&leverage=2&margin_mode=CROSS&price=19500&subtype=TRAILING_STOP_LOSS_LIMIT&trailing_delta=250&trigger=LAST_TRADED_PRICE",
+     "data": {
+      "activation_price": "19000",
+      "amount": "0.01000",
+      "datetime": "2022-01-31 14:43:15.796000",
+      "id": "1234123412341247",
+      "leverage": "2",
+      "margin_mode": "CROSS",
+      "market": "BTC/USD-PERP",
+      "price": "19500",
+      "subtype": "TRAILING_STOP_LOSS_LIMIT",
+      "trailing_delta": 250,
+      "trigger": "LAST_TRADED_PRICE",
+      "type": "0"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/buy/btcusd/": {
+   "POST": [
+    {
+     "bodyParams": "amount=0.5&client_order_id=123456789&price=20000",
+     "data": {
+      "amount": "0.50000000",
+      "client_order_id": "123456789",
+      "datetime": "2022-01-31 14:43:15.796000",
+      "id": "1234123412341236",
+      "market": "BTC/USD",
+      "price": "20000.00",
+      "type": "0"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    },
+    {
+     "bodyParams": "amount=0.5&expire_time=1767225600000&gtd_order=True&price=20000",
+     "data": {
+      "amount": "0.50000000",
+      "datetime": "2022-01-31 14:43:15.796000",
+      "id": "1234123412341237",
+      "market": "BTC/USD",
+      "price": "20000.00",
+      "type": "0"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    },
+    {
+     "bodyParams": "amount=0.25&limit_price=21000&price=20000",
+     "data": {
+      "amount": "0.25000000",
+      "datetime": "2022-01-31 14:43:15.796000",
+      "id": "1234123412341245",
+      "market": "BTC/USD",
+      "price": "20000.00",
+      "type": "0"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/buy/instant/btcusd/": {
+   "POST": [
+    {
+     "bodyParams": "amount=100",
+     "data": {
+      "amount": "0.00119048",
+      "datetime": "2022-01-31 14:43:15.796000",
+      "id": "1234123412341239",
+      "market": "BTC/USD",
+      "price": "84000.00",
+      "type": "0"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/cancel_all_orders/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "canceled": [
+       {
+        "amount": 0.4,
+        "currency_pair": "BTC/USD",
+        "id": 1234123412341234,
+        "market": "BTC/USD",
+        "price": 100,
+        "type": 0
+       },
+       {
+        "amount": 0.01,
+        "currency_pair": "BTC/USD-PERP",
+        "id": 1234123412341235,
+        "market": "BTC/USD-PERP",
+        "price": 85000,
+        "type": 1
+       }
+      ],
+      "success": true
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/cancel_all_orders/btceur/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "canceled": [],
+      "success": true
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/cancel_all_orders/btcusd-perp/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "canceled": [
+       {
+        "amount": 0.01,
+        "currency_pair": "BTC/USD-PERP",
+        "id": 1234123412341235,
+        "market": "BTC/USD-PERP",
+        "price": 85000,
+        "type": 1
+       }
+      ],
+      "success": false
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/cancel_all_orders/btcusd/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "canceled": [
+       {
+        "amount": 0.4,
+        "currency_pair": "BTC/USD",
+        "id": 1234123412341234,
+        "market": "BTC/USD",
+        "price": 100,
+        "type": 0
+       }
+      ],
+      "success": true
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/cancel_all_orders/eurusd/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "canceled": [],
+      "success": true
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/cancel_all_orders/xrpeur/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "canceled": [],
+      "success": true
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/cancel_all_orders/xrpusd/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "canceled": [],
+      "success": true
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/cancel_order/": {
+   "POST": [
+    {
+     "bodyParams": "id=1453282316578816",
+     "data": {
+      "amount": "0.02035278",
+      "id": 1453282316578816,
+      "market": "BTC/USD",
+      "price": "2100.45",
+      "status": "Canceled",
+      "type": 0
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    },
+    {
+     "bodyParams": "client_order_id=my-order-123",
+     "data": {
+      "amount": 0.5,
+      "id": 1453282316578817,
+      "market": "BTC/USD-PERP",
+      "price": 2100.45,
+      "status": "Cancel pending",
+      "type": 1
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/close_position/": {
+   "POST": [
+    {
+     "bodyParams": "position_id=1234567890",
+     "data": {
+      "amount_delta": "0.01000",
+      "closing_fee_amount": "0.34",
+      "cumulative_funding": "-0.40",
+      "cumulative_liquidation_fees": "0",
+      "cumulative_price_pnl": "42.00",
+      "cumulative_socialized_loss": "0",
+      "cumulative_trading_fees": "1.60",
+      "entry_price": "80000",
+      "exit_price": "84000",
+      "id": "1234567890",
+      "leverage": "3.00",
+      "margin_mode": "ISOLATED",
+      "market": "BTC/USD-PERP",
+      "market_type": "PERPETUAL",
+      "pnl": "40.00",
+      "pnl_currency": "USD",
+      "pnl_percentage": "5.00",
+      "pnl_realized": "40.00",
+      "pnl_settled": "40.00",
+      "settlement_price": "84000",
+      "status": "SETTLED",
+      "time_closed": "1750154400000000",
+      "time_opened": "1750068000000000"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/json"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/close_positions/": {
+   "POST": [
+    {
+     "bodyParams": "margin_mode=ISOLATED&market=BTC%2FUSD-PERP&order_type=MARKET",
+     "data": {
+      "closed": [
+       {
+        "amount_delta": "0.01000",
+        "closing_fee_amount": "0.34",
+        "cumulative_funding": "-0.40",
+        "cumulative_liquidation_fees": "0",
+        "cumulative_price_pnl": "42.00",
+        "cumulative_socialized_loss": "0",
+        "cumulative_trading_fees": "1.60",
+        "entry_price": "80000",
+        "exit_price": "84000",
+        "id": "1234567880",
+        "leverage": "3.00",
+        "margin_mode": "ISOLATED",
+        "market": "BTC/USD-PERP",
+        "market_type": "PERPETUAL",
+        "pnl": "40.00",
+        "pnl_currency": "USD",
+        "pnl_percentage": "5.00",
+        "pnl_realized": "40.00",
+        "pnl_settled": "40.00",
+        "settlement_price": "84000",
+        "status": "SETTLED",
+        "time_closed": "1750154400000000",
+        "time_opened": "1750068000000000"
+       }
+      ],
+      "failed": []
+     },
+     "headers": {
+      "Content-Type": [
+       "application/json"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/collateral_change_impact/": {
+   "POST": [
+    {
+     "bodyParams": "collateral_deltas=%7B%22BTC%22%3A%22-0.01%22%2C%22USD%22%3A%22120%22%7D&margin_mode=CROSS",
+     "data": {
+      "estimated_initial_margin_ratio": "50.00",
+      "estimated_liquidation_prices": {
+       "1234567890": "9000.00"
+      },
+      "estimated_maintenance_margin_ratio": "25.00",
+      "margin_currency": "USD",
+      "total_estimated_margin": "1200.61"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/json"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/collateral_currencies/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "currency": "USD",
+       "haircut": "0"
+      },
+      {
+       "currency": "BTC",
+       "haircut": "0.1"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/crypto-transactions/": {
+   "POST": [
+    {
+     "bodyParams": "limit=1000",
+     "data": {
+      "deposits": [
+       {
+        "amount": 1.23,
+        "currency": "BTC",
+        "datetime": 1759995000,
+        "destinationAddress": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+        "id": 1,
+        "network": "bitcoin",
+        "originator_address": "1htZQJS6YUUPIGNNPC9425xENXQS2JwM7C",
+        "pending_reason": "ADDRESS_VERIFICATION_NEEDED",
+        "status": "PENDING",
+        "txid": "e4123d1d57df4106aaae5ec4d77eb6cd42e226d020a0a2c1c7919d14b93"
+       }
+      ],
+      "ripple_iou_transactions": [],
+      "withdrawals": [
+       {
+        "amount": 0.00012,
+        "currency": "BTC",
+        "datetime": 1642665114,
+        "destinationAddress": "3FiKkjgZ6Sj4RWp3ZsCjYh5Pt7ZCBsL7uF",
+        "network": "bitcoin",
+        "txid": null
+       }
+      ]
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    },
+    {
+     "bodyParams": "include_ious=True&limit=10",
+     "data": {
+      "deposits": [
+       {
+        "amount": 1.23,
+        "currency": "BTC",
+        "datetime": 1759995000,
+        "destinationAddress": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+        "id": 1,
+        "network": "bitcoin",
+        "originator_address": "1htZQJS6YUUPIGNNPC9425xENXQS2JwM7C",
+        "pending_reason": "ADDRESS_VERIFICATION_NEEDED",
+        "status": "PENDING",
+        "txid": "e4123d1d57df4106aaae5ec4d77eb6cd42e226d020a0a2c1c7919d14b93"
+       }
+      ],
+      "ripple_iou_transactions": [],
+      "withdrawals": [
+       {
+        "amount": 0.00012,
+        "currency": "BTC",
+        "datetime": 1642665114,
+        "destinationAddress": "3FiKkjgZ6Sj4RWp3ZsCjYh5Pt7ZCBsL7uF",
+        "network": "bitcoin",
+        "txid": null
+       }
+      ]
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/crypto-transactions/deposits/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "amount": 1.23,
+       "currency": "BTC",
+       "datetime": 1759995000,
+       "destination_address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+       "id": 1,
+       "network": "bitcoin",
+       "originator_address": "1htZQJS6YUUPIGNNPC9425xENXQS2JwM7C",
+       "pending_reason": "ADDRESS_VERIFICATION_NEEDED",
+       "status": "PENDING",
+       "txid": "e4123d1d57df4106aaae5ec4d77eb6cd42e226d020a0a2c1c7919d14b93"
+      }
+     ],
+     "headers": {},
+     "queryString": "limit=10&status=PENDING"
+    }
+   ]
+  },
+  "/api/v2/crypto-transactions/deposits/1/": {
+   "POST": [
+    {
+     "bodyParams": "originator_info=%7B%22retail_info%22%3A%7B%22first_name%22%3A%22John%22%2C%22last_name%22%3A%22Doe%22%7D%7D&originator_thirdparty=true",
+     "data": null,
+     "headers": {
+      "Content-Type": [
+       "application/json"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/crypto-transactions/deposits/1/reject/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": null,
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/currencies/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "available_supply": "19934406",
+       "currency": "BTC",
+       "decimals": 8,
+       "deposit": "Enabled",
+       "logo": "https://assets.bitstamp.net/assets/logos/btc.svg",
+       "name": "Bitcoin",
+       "networks": [
+        {
+         "deposit": "Enabled",
+         "network": "bitcoin",
+         "withdrawal": "Enabled",
+         "withdrawal_decimals": 8,
+         "withdrawal_minimum_amount": "0.00006000"
+        },
+        {
+         "deposit": "Disabled",
+         "network": "xrpl",
+         "withdrawal": "Disabled",
+         "withdrawal_decimals": 8
+        }
+       ],
+       "symbol": "\u20bf",
+       "type": "crypto",
+       "withdrawal": "Enabled"
+      },
+      {
+       "available_supply": "120698861",
+       "currency": "ETH",
+       "decimals": 8,
+       "deposit": "Enabled",
+       "logo": "https://assets.bitstamp.net/assets/logos/eth.svg",
+       "name": "Ethereum",
+       "networks": [
+        {
+         "deposit": "Enabled",
+         "network": "ethereum",
+         "withdrawal": "Enabled",
+         "withdrawal_decimals": 8,
+         "withdrawal_minimum_amount": "0.001"
+        },
+        {
+         "deposit": "Enabled",
+         "network": "hoodeth",
+         "withdrawal": "Enabled",
+         "withdrawal_decimals": 8,
+         "withdrawal_minimum_amount": "0.00015"
+        },
+        {
+         "deposit": "Enabled",
+         "network": "op-mainnet",
+         "withdrawal": "Enabled",
+         "withdrawal_decimals": 8,
+         "withdrawal_minimum_amount": "0.0003"
+        },
+        {
+         "deposit": "Enabled",
+         "network": "polygon",
+         "withdrawal": "Enabled",
+         "withdrawal_decimals": 8,
+         "withdrawal_minimum_amount": "0.002"
+        },
+        {
+         "deposit": "Disabled",
+         "network": "xrpl",
+         "withdrawal": "Disabled",
+         "withdrawal_decimals": 8
+        }
+       ],
+       "symbol": "\u039e",
+       "type": "crypto",
+       "withdrawal": "Enabled"
+      },
+      {
+       "available_supply": "59916045245",
+       "currency": "XRP",
+       "decimals": 8,
+       "deposit": "Enabled",
+       "logo": "https://assets.bitstamp.net/assets/logos/xrp.svg",
+       "name": "XRP",
+       "networks": [
+        {
+         "deposit": "Enabled",
+         "network": "xrpl",
+         "withdrawal": "Enabled",
+         "withdrawal_decimals": 6,
+         "withdrawal_minimum_amount": "1"
+        }
+       ],
+       "type": "crypto",
+       "withdrawal": "Enabled"
+      },
+      {
+       "available_supply": "",
+       "currency": "EUR",
+       "decimals": 2,
+       "deposit": "Enabled",
+       "logo": "https://assets.bitstamp.net/assets/logos/eur.svg",
+       "name": "Euro",
+       "networks": [
+        {
+         "deposit": "Disabled",
+         "network": "xrpl",
+         "withdrawal": "Disabled",
+         "withdrawal_decimals": 2
+        }
+       ],
+       "symbol": "\u20ac",
+       "type": "fiat",
+       "withdrawal": "Enabled"
+      },
+      {
+       "available_supply": "0",
+       "currency": "USD",
+       "decimals": 2,
+       "deposit": "Enabled",
+       "logo": "https://assets.bitstamp.net/assets/logos/usd.svg",
+       "name": "U.S. dollar",
+       "networks": [
+        {
+         "deposit": "Disabled",
+         "network": "xrpl",
+         "withdrawal": "Disabled",
+         "withdrawal_decimals": 2
+        }
+       ],
+       "symbol": "$",
+       "type": "fiat",
+       "withdrawal": "Enabled"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/derivatives/market_hours/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "market": "GOLD/USD-PERP",
+       "reference_index_publishing_hours": {
+        "current_close": "2026-09-25T21:00:00+00:00",
+        "current_open": "2026-09-24T22:00:00+00:00",
+        "is_reference_index_publishing": true,
+        "next_close": "2026-09-28T21:00:00+00:00",
+        "next_open": "2026-09-27T22:00:00+00:00",
+        "schedule": [
+         {
+          "end": "2026-09-25T21:00:00+00:00",
+          "start": "2026-09-24T22:00:00+00:00",
+          "type": "OPEN_HOURS"
+         },
+         {
+          "end": "2026-09-27T22:00:00+00:00",
+          "start": "2026-09-25T21:00:00+00:00",
+          "type": "CLOSED_HOURS"
+         },
+         {
+          "end": "2026-09-28T21:00:00+00:00",
+          "start": "2026-09-27T22:00:00+00:00",
+          "type": "OPEN_HOURS"
+         },
+         {
+          "end": "2026-09-28T22:00:00+00:00",
+          "start": "2026-09-28T21:00:00+00:00",
+          "type": "CLOSED_HOURS"
+         }
+        ]
+       },
+       "trading_hours": "24/7"
+      },
+      {
+       "market": "SILVER/USD-PERP",
+       "reference_index_publishing_hours": {
+        "current_close": "2026-09-25T21:00:00+00:00",
+        "current_open": "2026-09-24T22:00:00+00:00",
+        "is_reference_index_publishing": true,
+        "next_close": "2026-09-28T21:00:00+00:00",
+        "next_open": "2026-09-27T22:00:00+00:00",
+        "schedule": [
+         {
+          "end": "2026-09-25T21:00:00+00:00",
+          "start": "2026-09-24T22:00:00+00:00",
+          "type": "OPEN_HOURS"
+         },
+         {
+          "end": "2026-09-27T22:00:00+00:00",
+          "start": "2026-09-25T21:00:00+00:00",
+          "type": "CLOSED_HOURS"
+         },
+         {
+          "end": "2026-09-28T21:00:00+00:00",
+          "start": "2026-09-27T22:00:00+00:00",
+          "type": "OPEN_HOURS"
+         },
+         {
+          "end": "2026-09-28T22:00:00+00:00",
+          "start": "2026-09-28T21:00:00+00:00",
+          "type": "CLOSED_HOURS"
+         }
+        ]
+       },
+       "trading_hours": "24/7"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/derivatives/market_hours/goldusd-perp/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "market": "GOLD/USD-PERP",
+      "reference_index_publishing_hours": {
+       "current_close": "2026-09-25T21:00:00+00:00",
+       "current_open": "2026-09-24T22:00:00+00:00",
+       "is_reference_index_publishing": true,
+       "next_close": "2026-09-28T21:00:00+00:00",
+       "next_open": "2026-09-27T22:00:00+00:00",
+       "schedule": [
+        {
+         "end": "2026-09-25T21:00:00+00:00",
+         "start": "2026-09-24T22:00:00+00:00",
+         "type": "OPEN_HOURS"
+        },
+        {
+         "end": "2026-09-27T22:00:00+00:00",
+         "start": "2026-09-25T21:00:00+00:00",
+         "type": "CLOSED_HOURS"
+        },
+        {
+         "end": "2026-09-28T21:00:00+00:00",
+         "start": "2026-09-27T22:00:00+00:00",
+         "type": "OPEN_HOURS"
+        },
+        {
+         "end": "2026-09-28T22:00:00+00:00",
+         "start": "2026-09-28T21:00:00+00:00",
+         "type": "CLOSED_HOURS"
+        }
+       ]
+      },
+      "trading_hours": "24/7"
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/earn/subscribe/": {
+   "POST": [
+    {
+     "bodyParams": "amount=10&currency=ETH&earn_term=FLEXIBLE&earn_type=STAKING",
+     "data": null,
+     "headers": {
+      "Content-Type": [
+       "application/json"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/earn/subscriptions/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "activation_period": "24 hours",
+       "amount": 10,
+       "amount_earned": 0.12,
+       "available_amount": 9.5,
+       "currency": "ETH",
+       "distribution_period": "WEEKLY",
+       "estimated_annual_yield": 3.5,
+       "minimum_subscription_amount": 0,
+       "term": "FLEXIBLE",
+       "type": "STAKING"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/earn/subscriptions/setting/": {
+   "POST": [
+    {
+     "bodyParams": "currency=ADA&earn_type=STAKING&setting=OPT_IN",
+     "data": null,
+     "headers": {
+      "Content-Type": [
+       "application/json"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/earn/transactions/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "amount": 10,
+       "currency": "ETH",
+       "datetime": "2022-01-31 14:43:15.796000",
+       "quote_currency": "USD",
+       "status": "COMPLETED",
+       "type": "SUBSCRIBE",
+       "value": 20000
+      }
+     ],
+     "headers": {},
+     "queryString": "currency=ETH&limit=10"
+    }
+   ]
+  },
+  "/api/v2/earn/unsubscribe/": {
+   "POST": [
+    {
+     "bodyParams": "amount=10&currency=ETH&earn_term=FLEXIBLE&earn_type=STAKING",
+     "data": null,
+     "headers": {
+      "Content-Type": [
+       "application/json"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/estimated_order_impact/": {
+   "POST": [
+    {
+     "bodyParams": "amount=0.01&leverage=3&margin_mode=CROSS&market=BTC%2FUSD-PERP&order_side=SELL&order_type=MARKET&reduce_only=true",
+     "data": {
+      "additional_required_margin": "100.00",
+      "estimated_fee": "0.61",
+      "estimated_liquidation_prices": {
+       "BTC/USD-PERP": "90000.00",
+       "ETH/USD-PERP": "900.00"
+      },
+      "is_order_placeable": "YES",
+      "margin_currency": "USD",
+      "margin_required_for_order": null,
+      "margin_tier": {
+       "breakdown": [
+        {
+         "exposure": "1000.00",
+         "leverage": "5.00",
+         "tier": 1
+        }
+       ]
+      }
+     },
+     "headers": {
+      "Content-Type": [
+       "application/json"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/eth_address/": {
+   "POST": [
+    {
+     "bodyParams": "network=ethereum",
+     "data": {
+      "address": "0x6a56f5b80f04b4fd70d64d72e1396698635e5436"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/eur_usd/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "buy": "1.17311222",
+      "sell": "1.09999500"
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/fees/trading/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "currency_pair": "btcusd",
+       "fees": {
+        "maker": "0.30000",
+        "taker": "0.40000"
+       },
+       "market": "btcusd"
+      },
+      {
+       "currency_pair": "ltcbtc",
+       "fees": {
+        "maker": "0.30000",
+        "taker": "0.40000"
+       },
+       "market": "ltcbtc"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/fees/trading/btcusd/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "currency_pair": "btcusd",
+      "fees": {
+       "maker": "0.30000",
+       "taker": "0.40000"
+      },
+      "market": "btcusd"
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/fees/trading/ltcbtc/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "currency_pair": "ltcbtc",
+      "fees": {
+       "maker": "0.30000",
+       "taker": "0.40000"
+      },
+      "market": "ltcbtc"
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/fees/withdrawal/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "currency": "btc",
+       "fee": "0.00015000",
+       "network": "bitcoin"
+      },
+      {
+       "currency": "eth",
+       "fee": "0.00100000",
+       "network": "ethereum"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/fees/withdrawal/btc/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "currency": "btc",
+      "fee": "0.00015000",
+      "network": "bitcoin"
+     },
+     "headers": {},
+     "queryString": ""
+    },
+    {
+     "bodyParams": "network=lightning",
+     "data": {
+      "currency": "btc",
+      "fee": "0.00001000",
+      "network": "lightning"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/fees/withdrawal/ltc/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "currency": "ltc",
+      "fee": "0.00100000",
+      "network": "litecoin"
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/funding_rate/btcusd-perp/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "funding_rate": "0.000002",
+      "market": "BTC/USD-PERP",
+      "next_funding_time": "1790323200",
+      "timestamp": "1790317287"
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/funding_rate_history/btcusd-perp/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "funding_rate_history": [
+       {
+        "funding_rate": "0.000019",
+        "timestamp": "1790236800"
+       },
+       {
+        "funding_rate": "0",
+        "timestamp": "1790265600"
+       },
+       {
+        "funding_rate": "0",
+        "timestamp": "1790294400"
+       }
+      ],
+      "market": "BTC/USD-PERP"
+     },
+     "headers": {},
+     "queryString": "limit=3"
+    },
+    {
+     "bodyParams": "",
+     "data": {
+      "funding_rate_history": [
+       {
+        "funding_rate": "0.00036",
+        "timestamp": "1787443200"
+       },
+       {
+        "funding_rate": "0.000524",
+        "timestamp": "1787472000"
+       },
+       {
+        "funding_rate": "0.00037",
+        "timestamp": "1787500800"
+       },
+       {
+        "funding_rate": "0.000336",
+        "timestamp": "1787529600"
+       },
+       {
+        "funding_rate": "0.000423",
+        "timestamp": "1787558400"
+       },
+       {
+        "funding_rate": "0.000379",
+        "timestamp": "1787587200"
+       },
+       {
+        "funding_rate": "0.000309",
+        "timestamp": "1787616000"
+       },
+       {
+        "funding_rate": "0.000286",
+        "timestamp": "1787644800"
+       },
+       {
+        "funding_rate": "0.000076",
+        "timestamp": "1787673600"
+       },
+       {
+        "funding_rate": "0.000083",
+        "timestamp": "1787702400"
+       },
+       {
+        "funding_rate": "0.000094",
+        "timestamp": "1787731200"
+       },
+       {
+        "funding_rate": "0.000047",
+        "timestamp": "1787760000"
+       },
+       {
+        "funding_rate": "0.000058",
+        "timestamp": "1787788800"
+       },
+       {
+        "funding_rate": "0.000084",
+        "timestamp": "1787817600"
+       },
+       {
+        "funding_rate": "0.000025",
+        "timestamp": "1787846400"
+       },
+       {
+        "funding_rate": "0.000011",
+        "timestamp": "1787875200"
+       },
+       {
+        "funding_rate": "0.000072",
+        "timestamp": "1787904000"
+       },
+       {
+        "funding_rate": "0.000119",
+        "timestamp": "1787932800"
+       },
+       {
+        "funding_rate": "0.000104",
+        "timestamp": "1787961600"
+       },
+       {
+        "funding_rate": "0.000082",
+        "timestamp": "1787990400"
+       },
+       {
+        "funding_rate": "0.000064",
+        "timestamp": "1788019200"
+       },
+       {
+        "funding_rate": "0.00007",
+        "timestamp": "1788048000"
+       },
+       {
+        "funding_rate": "0.000045",
+        "timestamp": "1788076800"
+       },
+       {
+        "funding_rate": "0.000075",
+        "timestamp": "1788105600"
+       },
+       {
+        "funding_rate": "0.000047",
+        "timestamp": "1788134400"
+       },
+       {
+        "funding_rate": "0.00013",
+        "timestamp": "1788163200"
+       },
+       {
+        "funding_rate": "0.000152",
+        "timestamp": "1788192000"
+       },
+       {
+        "funding_rate": "0.000064",
+        "timestamp": "1788220800"
+       },
+       {
+        "funding_rate": "0.000124",
+        "timestamp": "1788249600"
+       },
+       {
+        "funding_rate": "0.000095",
+        "timestamp": "1788278400"
+       },
+       {
+        "funding_rate": "0.000128",
+        "timestamp": "1788307200"
+       },
+       {
+        "funding_rate": "0.000123",
+        "timestamp": "1788336000"
+       },
+       {
+        "funding_rate": "0.000087",
+        "timestamp": "1788364800"
+       },
+       {
+        "funding_rate": "0.000067",
+        "timestamp": "1788393600"
+       },
+       {
+        "funding_rate": "0.0001",
+        "timestamp": "1788422400"
+       },
+       {
+        "funding_rate": "0.000032",
+        "timestamp": "1788451200"
+       },
+       {
+        "funding_rate": "0",
+        "timestamp": "1788480000"
+       },
+       {
+        "funding_rate": "0.000054",
+        "timestamp": "1788508800"
+       },
+       {
+        "funding_rate": "0.000045",
+        "timestamp": "1788537600"
+       },
+       {
+        "funding_rate": "0.000009",
+        "timestamp": "1788566400"
+       },
+       {
+        "funding_rate": "0.000018",
+        "timestamp": "1788595200"
+       },
+       {
+        "funding_rate": "0.000049",
+        "timestamp": "1788624000"
+       },
+       {
+        "funding_rate": "0.000066",
+        "timestamp": "1788652800"
+       },
+       {
+        "funding_rate": "0.000097",
+        "timestamp": "1788681600"
+       },
+       {
+        "funding_rate": "0.000127",
+        "timestamp": "1788710400"
+       },
+       {
+        "funding_rate": "0.000133",
+        "timestamp": "1788739200"
+       },
+       {
+        "funding_rate": "0.000158",
+        "timestamp": "1788768000"
+       },
+       {
+        "funding_rate": "0.000132",
+        "timestamp": "1788796800"
+       },
+       {
+        "funding_rate": "0.000146",
+        "timestamp": "1788825600"
+       },
+       {
+        "funding_rate": "0.000167",
+        "timestamp": "1788854400"
+       },
+       {
+        "funding_rate": "0.00017",
+        "timestamp": "1788883200"
+       },
+       {
+        "funding_rate": "0.000163",
+        "timestamp": "1788912000"
+       },
+       {
+        "funding_rate": "0.000157",
+        "timestamp": "1788940800"
+       },
+       {
+        "funding_rate": "0.00015",
+        "timestamp": "1788969600"
+       },
+       {
+        "funding_rate": "0.000113",
+        "timestamp": "1788998400"
+       },
+       {
+        "funding_rate": "0.000153",
+        "timestamp": "1789027200"
+       },
+       {
+        "funding_rate": "0.000158",
+        "timestamp": "1789056000"
+       },
+       {
+        "funding_rate": "0.000107",
+        "timestamp": "1789084800"
+       },
+       {
+        "funding_rate": "0.000138",
+        "timestamp": "1789113600"
+       },
+       {
+        "funding_rate": "0.000122",
+        "timestamp": "1789142400"
+       },
+       {
+        "funding_rate": "0.000115",
+        "timestamp": "1789171200"
+       },
+       {
+        "funding_rate": "0.000118",
+        "timestamp": "1789200000"
+       },
+       {
+        "funding_rate": "0.000134",
+        "timestamp": "1789228800"
+       },
+       {
+        "funding_rate": "0.000135",
+        "timestamp": "1789257600"
+       },
+       {
+        "funding_rate": "0.000184",
+        "timestamp": "1789286400"
+       },
+       {
+        "funding_rate": "0.000167",
+        "timestamp": "1789315200"
+       },
+       {
+        "funding_rate": "0.000155",
+        "timestamp": "1789344000"
+       },
+       {
+        "funding_rate": "0.000184",
+        "timestamp": "1789372800"
+       },
+       {
+        "funding_rate": "0.000148",
+        "timestamp": "1789401600"
+       },
+       {
+        "funding_rate": "0.000051",
+        "timestamp": "1789430400"
+       },
+       {
+        "funding_rate": "0.000116",
+        "timestamp": "1789459200"
+       },
+       {
+        "funding_rate": "0.000199",
+        "timestamp": "1789488000"
+       },
+       {
+        "funding_rate": "0.000212",
+        "timestamp": "1789516800"
+       },
+       {
+        "funding_rate": "0.000178",
+        "timestamp": "1789545600"
+       },
+       {
+        "funding_rate": "0.00013",
+        "timestamp": "1789574400"
+       },
+       {
+        "funding_rate": "0.000147",
+        "timestamp": "1789603200"
+       },
+       {
+        "funding_rate": "0.000156",
+        "timestamp": "1789632000"
+       },
+       {
+        "funding_rate": "0.000107",
+        "timestamp": "1789660800"
+       },
+       {
+        "funding_rate": "0.000082",
+        "timestamp": "1789689600"
+       },
+       {
+        "funding_rate": "0.000138",
+        "timestamp": "1789718400"
+       },
+       {
+        "funding_rate": "0.000019",
+        "timestamp": "1789747200"
+       },
+       {
+        "funding_rate": "0",
+        "timestamp": "1789776000"
+       },
+       {
+        "funding_rate": "0",
+        "timestamp": "1789804800"
+       },
+       {
+        "funding_rate": "0.000038",
+        "timestamp": "1789833600"
+       },
+       {
+        "funding_rate": "0.000055",
+        "timestamp": "1789862400"
+       },
+       {
+        "funding_rate": "0.000037",
+        "timestamp": "1789891200"
+       },
+       {
+        "funding_rate": "0.000112",
+        "timestamp": "1789920000"
+       },
+       {
+        "funding_rate": "0.000042",
+        "timestamp": "1789948800"
+       },
+       {
+        "funding_rate": "0.000107",
+        "timestamp": "1789977600"
+       },
+       {
+        "funding_rate": "0.000009",
+        "timestamp": "1790006400"
+       },
+       {
+        "funding_rate": "0.000126",
+        "timestamp": "1790035200"
+       },
+       {
+        "funding_rate": "0.000146",
+        "timestamp": "1790064000"
+       },
+       {
+        "funding_rate": "0.000061",
+        "timestamp": "1790092800"
+       },
+       {
+        "funding_rate": "0",
+        "timestamp": "1790121600"
+       },
+       {
+        "funding_rate": "0.00003",
+        "timestamp": "1790150400"
+       },
+       {
+        "funding_rate": "0.000005",
+        "timestamp": "1790179200"
+       },
+       {
+        "funding_rate": "0.000006",
+        "timestamp": "1790208000"
+       },
+       {
+        "funding_rate": "0.000019",
+        "timestamp": "1790236800"
+       },
+       {
+        "funding_rate": "0",
+        "timestamp": "1790265600"
+       },
+       {
+        "funding_rate": "0",
+        "timestamp": "1790294400"
+       }
+      ],
+      "market": "BTC/USD-PERP"
+     },
+     "headers": {},
+     "queryString": "limit=100"
+    },
+    {
+     "bodyParams": "",
+     "data": {
+      "funding_rate_history": [
+       {
+        "funding_rate": "0",
+        "timestamp": "1790294400"
+       }
+      ],
+      "market": "BTC/USD-PERP"
+     },
+     "headers": {},
+     "queryString": "limit=1"
+    }
+   ]
+  },
+  "/api/v2/get_max_order_amount/": {
+   "POST": [
+    {
+     "bodyParams": "additional_collateral=%7B%22USD%22%3A%22120%22%7D&leverage=3&margin_mode=ISOLATED&market=BTC%2FUSD-PERP&order_type=LIMIT&price=84000&side=BUY",
+     "data": {
+      "maximum_order_amount": "1.23456",
+      "maximum_order_amount_currency": "BTC",
+      "maximum_order_value": "103703.04",
+      "maximum_order_value_currency": "USD"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/json"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/instant_convert_address/info/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "address": "3MDvHUAg41uJx1511gDotsf4ccKuc9frz1",
+       "currency_pair": "BTC/USD",
+       "transactions": [
+        {
+         "count": 1,
+         "order_id": 1,
+         "trades": [
+          {
+           "btc_amount": "0.01",
+           "exchange_rate": "84000.0",
+           "fees": "0.0"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/instant_convert_address/new/": {
+   "POST": [
+    {
+     "bodyParams": "address_format=BECH32&liquidation_currency=USD",
+     "data": {
+      "address": "3MDvHUAg41uJx1511gDotsf4ccKuc9frz1"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/leverage_settings/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "leverage_current": "3.00",
+       "leverage_max": "10.00",
+       "margin_mode": "CROSS",
+       "market": "BTC/USD-PERP"
+      },
+      {
+       "leverage_current": "5.00",
+       "leverage_max": "10.00",
+       "margin_mode": "ISOLATED",
+       "market": "BTC/USD-PERP"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    },
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "leverage_current": "3.00",
+       "leverage_max": "10.00",
+       "margin_mode": "CROSS",
+       "market": "BTC/USD-PERP"
+      }
+     ],
+     "headers": {},
+     "queryString": "margin_mode=CROSS&market=BTC%2FUSD-PERP"
+    },
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "leverage_current": "5.00",
+       "leverage_max": "10.00",
+       "margin_mode": "ISOLATED",
+       "market": "BTC/USD-PERP"
+      }
+     ],
+     "headers": {},
+     "queryString": "margin_mode=ISOLATED&market=BTC%2FUSD-PERP"
+    }
+   ],
+   "POST": [
+    {
+     "bodyParams": "leverage=5&margin_mode=ISOLATED&market=BTC%2FUSD-PERP",
+     "data": {
+      "leverage_current": "5.00",
+      "leverage_max": "10.00",
+      "margin_mode": "ISOLATED",
+      "market": "BTC/USD-PERP"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/json"
+      ]
+     },
+     "queryString": ""
+    },
+    {
+     "bodyParams": "margin_mode=ISOLATED&market=BTC%2FUSD-PERP",
+     "data": {
+      "leverage_current": "5.00",
+      "leverage_max": "10.00",
+      "margin_mode": "ISOLATED",
+      "market": "BTC/USD-PERP"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/json"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/margin_info/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "account_margin": "20000.00",
+      "account_margin_available": "18000.00",
+      "account_margin_currency": "USD",
+      "account_margin_reserved": "2000.00",
+      "assets": [
+       {
+        "asset": "USD",
+        "available": "13500.00",
+        "margin_available": "13500.00",
+        "reserved": "1500.00",
+        "total_amount": "15000.00"
+       },
+       {
+        "asset": "BTC",
+        "available": "0.09000000",
+        "margin_available": "7560.00",
+        "reserved": "0.01000000",
+        "total_amount": "0.10000000"
+       }
+      ],
+      "implied_leverage": null,
+      "initial_margin_ratio": "10.00",
+      "maintenance_margin_ratio": "5.00"
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/margin_tiers/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "market": "BTC/USD-PERP",
+       "tiers": [
+        {
+         "close_out_margin_previous_level_max": "0",
+         "close_out_margin_rate": "0.025",
+         "initial_margin_previous_level_max": "0",
+         "initial_margin_rate": "0.1",
+         "maintenance_margin_previous_level_max": "0",
+         "maintenance_margin_rate": "0.05",
+         "max_leverage": "10",
+         "size_limit_high": "1000000",
+         "size_limit_low": "0",
+         "tier": "1"
+        },
+        {
+         "close_out_margin_previous_level_max": "25000",
+         "close_out_margin_rate": "0.0358",
+         "initial_margin_previous_level_max": "100000",
+         "initial_margin_rate": "0.1429",
+         "maintenance_margin_previous_level_max": "50000",
+         "maintenance_margin_rate": "0.0715",
+         "max_leverage": "7",
+         "size_limit_high": "1500000",
+         "size_limit_low": "1000000",
+         "tier": "2"
+        },
+        {
+         "close_out_margin_previous_level_max": "42900",
+         "close_out_margin_rate": "0.05",
+         "initial_margin_previous_level_max": "171450",
+         "initial_margin_rate": "0.2",
+         "maintenance_margin_previous_level_max": "85750",
+         "maintenance_margin_rate": "0.1",
+         "max_leverage": "5",
+         "size_limit_high": "2500000",
+         "size_limit_low": "1500000",
+         "tier": "3"
+        },
+        {
+         "close_out_margin_previous_level_max": "92900",
+         "close_out_margin_rate": "0.0625",
+         "initial_margin_previous_level_max": "371450",
+         "initial_margin_rate": "0.25",
+         "maintenance_margin_previous_level_max": "185750",
+         "maintenance_margin_rate": "0.125",
+         "max_leverage": "4",
+         "size_limit_high": "5000000",
+         "size_limit_low": "2500000",
+         "tier": "4"
+        },
+        {
+         "close_out_margin_previous_level_max": "249150",
+         "close_out_margin_rate": "0.0834",
+         "initial_margin_previous_level_max": "996450",
+         "initial_margin_rate": "0.3334",
+         "maintenance_margin_previous_level_max": "498250",
+         "maintenance_margin_rate": "0.1667",
+         "max_leverage": "3",
+         "size_limit_high": "10000000",
+         "size_limit_low": "5000000",
+         "tier": "5"
+        },
+        {
+         "close_out_margin_previous_level_max": "666150",
+         "close_out_margin_rate": "0.125",
+         "initial_margin_previous_level_max": "2663450",
+         "initial_margin_rate": "0.5",
+         "maintenance_margin_previous_level_max": "1331750",
+         "maintenance_margin_rate": "0.25",
+         "max_leverage": "2",
+         "size_limit_high": "20000000",
+         "size_limit_low": "10000000",
+         "tier": "6"
+        },
+        {
+         "close_out_margin_previous_level_max": "1916150",
+         "close_out_margin_rate": "0.25",
+         "initial_margin_previous_level_max": "7663450",
+         "initial_margin_rate": "1",
+         "maintenance_margin_previous_level_max": "3831750",
+         "maintenance_margin_rate": "0.5",
+         "max_leverage": "1",
+         "size_limit_high": "18446744073709551615",
+         "size_limit_low": "20000000",
+         "tier": "7"
+        }
+       ]
+      },
+      {
+       "market": "ETH/USD-PERP",
+       "tiers": [
+        {
+         "close_out_margin_previous_level_max": "0",
+         "close_out_margin_rate": "0.025",
+         "initial_margin_previous_level_max": "0",
+         "initial_margin_rate": "0.1",
+         "maintenance_margin_previous_level_max": "0",
+         "maintenance_margin_rate": "0.05",
+         "max_leverage": "10",
+         "size_limit_high": "1000000",
+         "size_limit_low": "0",
+         "tier": "1"
+        },
+        {
+         "close_out_margin_previous_level_max": "25000",
+         "close_out_margin_rate": "0.0358",
+         "initial_margin_previous_level_max": "100000",
+         "initial_margin_rate": "0.1429",
+         "maintenance_margin_previous_level_max": "50000",
+         "maintenance_margin_rate": "0.0715",
+         "max_leverage": "7",
+         "size_limit_high": "1500000",
+         "size_limit_low": "1000000",
+         "tier": "2"
+        },
+        {
+         "close_out_margin_previous_level_max": "42900",
+         "close_out_margin_rate": "0.05",
+         "initial_margin_previous_level_max": "171450",
+         "initial_margin_rate": "0.2",
+         "maintenance_margin_previous_level_max": "85750",
+         "maintenance_margin_rate": "0.1",
+         "max_leverage": "5",
+         "size_limit_high": "2500000",
+         "size_limit_low": "1500000",
+         "tier": "3"
+        },
+        {
+         "close_out_margin_previous_level_max": "92900",
+         "close_out_margin_rate": "0.0625",
+         "initial_margin_previous_level_max": "371450",
+         "initial_margin_rate": "0.25",
+         "maintenance_margin_previous_level_max": "185750",
+         "maintenance_margin_rate": "0.125",
+         "max_leverage": "4",
+         "size_limit_high": "5000000",
+         "size_limit_low": "2500000",
+         "tier": "4"
+        },
+        {
+         "close_out_margin_previous_level_max": "249150",
+         "close_out_margin_rate": "0.0834",
+         "initial_margin_previous_level_max": "996450",
+         "initial_margin_rate": "0.3334",
+         "maintenance_margin_previous_level_max": "498250",
+         "maintenance_margin_rate": "0.1667",
+         "max_leverage": "3",
+         "size_limit_high": "10000000",
+         "size_limit_low": "5000000",
+         "tier": "5"
+        },
+        {
+         "close_out_margin_previous_level_max": "666150",
+         "close_out_margin_rate": "0.125",
+         "initial_margin_previous_level_max": "2663450",
+         "initial_margin_rate": "0.5",
+         "maintenance_margin_previous_level_max": "1331750",
+         "maintenance_margin_rate": "0.25",
+         "max_leverage": "2",
+         "size_limit_high": "20000000",
+         "size_limit_low": "10000000",
+         "tier": "6"
+        },
+        {
+         "close_out_margin_previous_level_max": "1916150",
+         "close_out_margin_rate": "0.25",
+         "initial_margin_previous_level_max": "7663450",
+         "initial_margin_rate": "1",
+         "maintenance_margin_previous_level_max": "3831750",
+         "maintenance_margin_rate": "0.5",
+         "max_leverage": "1",
+         "size_limit_high": "18446744073709551615",
+         "size_limit_low": "20000000",
+         "tier": "7"
+        }
+       ]
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/markets/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "base_currency": "EUR",
+       "base_decimals": 5,
+       "counter_currency": "USD",
+       "counter_decimals": 5,
+       "description": "Euro / U.S. dollar",
+       "instant_and_market_orders": "Enabled",
+       "instant_order_counter_decimals": 5,
+       "market_symbol": "eurusd",
+       "market_type": "SPOT",
+       "minimum_order_value": "10.00000",
+       "name": "EUR/USD",
+       "trading": "Enabled"
+      },
+      {
+       "base_currency": "BTC",
+       "base_decimals": 8,
+       "counter_currency": "USD",
+       "counter_decimals": 2,
+       "description": "Bitcoin / U.S. dollar",
+       "instant_and_market_orders": "Enabled",
+       "instant_order_counter_decimals": 2,
+       "market_symbol": "btcusd",
+       "market_type": "SPOT",
+       "minimum_order_value": "10.00",
+       "name": "BTC/USD",
+       "trading": "Enabled"
+      },
+      {
+       "base_currency": "BTC",
+       "base_decimals": 8,
+       "counter_currency": "EUR",
+       "counter_decimals": 2,
+       "description": "Bitcoin / Euro",
+       "instant_and_market_orders": "Enabled",
+       "instant_order_counter_decimals": 2,
+       "market_symbol": "btceur",
+       "market_type": "SPOT",
+       "minimum_order_value": "10.00",
+       "name": "BTC/EUR",
+       "trading": "Enabled"
+      },
+      {
+       "base_currency": "ETH",
+       "base_decimals": 6,
+       "counter_currency": "USD",
+       "counter_decimals": 2,
+       "description": "Ethereum / U.S. dollar",
+       "instant_and_market_orders": "Enabled",
+       "instant_order_counter_decimals": 2,
+       "market_symbol": "ethusd",
+       "market_type": "SPOT",
+       "minimum_order_value": "10.00",
+       "name": "ETH/USD",
+       "trading": "Enabled"
+      },
+      {
+       "base_currency": "LTC",
+       "base_decimals": 8,
+       "counter_currency": "USD",
+       "counter_decimals": 3,
+       "description": "Litecoin / U.S. dollar",
+       "instant_and_market_orders": "Enabled",
+       "instant_order_counter_decimals": 3,
+       "market_symbol": "ltcusd",
+       "market_type": "SPOT",
+       "minimum_order_value": "10.000",
+       "name": "LTC/USD",
+       "trading": "Enabled"
+      },
+      {
+       "base_currency": "LTC",
+       "base_decimals": 8,
+       "counter_currency": "BTC",
+       "counter_decimals": 8,
+       "description": "Litecoin / Bitcoin",
+       "instant_and_market_orders": "Enabled",
+       "instant_order_counter_decimals": 8,
+       "market_symbol": "ltcbtc",
+       "market_type": "SPOT",
+       "minimum_order_value": "0.00005000",
+       "name": "LTC/BTC",
+       "trading": "Enabled"
+      },
+      {
+       "base_currency": "XRP",
+       "base_decimals": 8,
+       "counter_currency": "USD",
+       "counter_decimals": 5,
+       "description": "XRP / U.S. dollar",
+       "instant_and_market_orders": "Enabled",
+       "instant_order_counter_decimals": 5,
+       "market_symbol": "xrpusd",
+       "market_type": "SPOT",
+       "minimum_order_value": "10.00000",
+       "name": "XRP/USD",
+       "trading": "Enabled"
+      },
+      {
+       "base_currency": "XRP",
+       "base_decimals": 8,
+       "counter_currency": "EUR",
+       "counter_decimals": 5,
+       "description": "XRP / Euro",
+       "instant_and_market_orders": "Enabled",
+       "instant_order_counter_decimals": 5,
+       "market_symbol": "xrpeur",
+       "market_type": "SPOT",
+       "minimum_order_value": "10.00000",
+       "name": "XRP/EUR",
+       "trading": "Enabled"
+      },
+      {
+       "asset_class": "CRYPTO",
+       "base_currency": "BTC",
+       "base_decimals": 5,
+       "contract_size": "1.00000000",
+       "counter_currency": "USD",
+       "counter_decimals": 0,
+       "description": "Bitcoin / U.S. dollar Perpetual",
+       "has_market_hours": false,
+       "instant_and_market_orders": "Enabled",
+       "instant_order_counter_decimals": 2,
+       "isin": "EZHKD4DNKHY3",
+       "market_symbol": "btcusd-perp",
+       "market_type": "PERPETUAL",
+       "max_leverage": "10.00",
+       "maximum_order_amount": "20.00000000",
+       "maximum_order_value": "1000000.00000000",
+       "minimum_order_amount": "0.00001000",
+       "minimum_order_value": "10",
+       "name": "BTC/USD-PERP",
+       "payoff_type": "Linear",
+       "trading": "Enabled",
+       "underlying_asset": "Kaiko BTC Benchmark Reference Rate"
+      },
+      {
+       "asset_class": "CRYPTO",
+       "base_currency": "ETH",
+       "base_decimals": 3,
+       "contract_size": "1.00000000",
+       "counter_currency": "USD",
+       "counter_decimals": 1,
+       "description": "Ethereum / U.S. dollar Perpetual",
+       "has_market_hours": false,
+       "instant_and_market_orders": "Enabled",
+       "instant_order_counter_decimals": 2,
+       "isin": "EZTS6C9N08Q8",
+       "market_symbol": "ethusd-perp",
+       "market_type": "PERPETUAL",
+       "max_leverage": "10.00",
+       "maximum_order_amount": "750.00000000",
+       "maximum_order_value": "1000000.00000000",
+       "minimum_order_amount": "0.00100000",
+       "minimum_order_value": "10.0",
+       "name": "ETH/USD-PERP",
+       "payoff_type": "Linear",
+       "trading": "Enabled",
+       "underlying_asset": "Kaiko ETH Benchmark Reference Rate"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    },
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "base_currency": "EUR",
+       "base_decimals": 5,
+       "counter_currency": "USD",
+       "counter_decimals": 5,
+       "description": "Euro / U.S. dollar",
+       "instant_and_market_orders": "Enabled",
+       "instant_order_counter_decimals": 5,
+       "market_symbol": "eurusd",
+       "market_type": "SPOT",
+       "minimum_order_value": "10.00000",
+       "name": "EUR/USD",
+       "trading": "Enabled"
+      },
+      {
+       "base_currency": "BTC",
+       "base_decimals": 8,
+       "counter_currency": "USD",
+       "counter_decimals": 2,
+       "description": "Bitcoin / U.S. dollar",
+       "instant_and_market_orders": "Enabled",
+       "instant_order_counter_decimals": 2,
+       "market_symbol": "btcusd",
+       "market_type": "SPOT",
+       "minimum_order_value": "10.00",
+       "name": "BTC/USD",
+       "trading": "Enabled"
+      },
+      {
+       "base_currency": "BTC",
+       "base_decimals": 8,
+       "counter_currency": "EUR",
+       "counter_decimals": 2,
+       "description": "Bitcoin / Euro",
+       "instant_and_market_orders": "Enabled",
+       "instant_order_counter_decimals": 2,
+       "market_symbol": "btceur",
+       "market_type": "SPOT",
+       "minimum_order_value": "10.00",
+       "name": "BTC/EUR",
+       "trading": "Enabled"
+      },
+      {
+       "base_currency": "ETH",
+       "base_decimals": 6,
+       "counter_currency": "USD",
+       "counter_decimals": 2,
+       "description": "Ethereum / U.S. dollar",
+       "instant_and_market_orders": "Enabled",
+       "instant_order_counter_decimals": 2,
+       "market_symbol": "ethusd",
+       "market_type": "SPOT",
+       "minimum_order_value": "10.00",
+       "name": "ETH/USD",
+       "trading": "Enabled"
+      },
+      {
+       "base_currency": "LTC",
+       "base_decimals": 8,
+       "counter_currency": "USD",
+       "counter_decimals": 3,
+       "description": "Litecoin / U.S. dollar",
+       "instant_and_market_orders": "Enabled",
+       "instant_order_counter_decimals": 3,
+       "market_symbol": "ltcusd",
+       "market_type": "SPOT",
+       "minimum_order_value": "10.000",
+       "name": "LTC/USD",
+       "trading": "Enabled"
+      },
+      {
+       "base_currency": "LTC",
+       "base_decimals": 8,
+       "counter_currency": "BTC",
+       "counter_decimals": 8,
+       "description": "Litecoin / Bitcoin",
+       "instant_and_market_orders": "Enabled",
+       "instant_order_counter_decimals": 8,
+       "market_symbol": "ltcbtc",
+       "market_type": "SPOT",
+       "minimum_order_value": "0.00005000",
+       "name": "LTC/BTC",
+       "trading": "Enabled"
+      },
+      {
+       "base_currency": "XRP",
+       "base_decimals": 8,
+       "counter_currency": "USD",
+       "counter_decimals": 5,
+       "description": "XRP / U.S. dollar",
+       "instant_and_market_orders": "Enabled",
+       "instant_order_counter_decimals": 5,
+       "market_symbol": "xrpusd",
+       "market_type": "SPOT",
+       "minimum_order_value": "10.00000",
+       "name": "XRP/USD",
+       "trading": "Enabled"
+      },
+      {
+       "base_currency": "XRP",
+       "base_decimals": 8,
+       "counter_currency": "EUR",
+       "counter_decimals": 5,
+       "description": "XRP / Euro",
+       "instant_and_market_orders": "Enabled",
+       "instant_order_counter_decimals": 5,
+       "market_symbol": "xrpeur",
+       "market_type": "SPOT",
+       "minimum_order_value": "10.00000",
+       "name": "XRP/EUR",
+       "trading": "Enabled"
+      }
+     ],
+     "headers": {},
+     "queryString": "entity=EUROPE_SA"
+    }
+   ]
+  },
+  "/api/v2/my_markets/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "name": "BTC/USD",
+       "url_symbol": "btcusd"
+      },
+      {
+       "name": "BTC/USD-PERP",
+       "url_symbol": "btcusd-perp"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/ohlc/btcusd-perp/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "data": {
+       "market": "BTC/USD-PERP",
+       "ohlc": [
+        {
+         "close": "109226",
+         "high": "109852",
+         "low": "107378",
+         "open": "108095",
+         "timestamp": "1756684800",
+         "volume": "9.93507"
+        },
+        {
+         "close": "111154",
+         "high": "111680",
+         "low": "108114",
+         "open": "109194",
+         "timestamp": "1756771200",
+         "volume": "21.36026"
+        },
+        {
+         "close": "111754",
+         "high": "112506",
+         "low": "110659",
+         "open": "111346",
+         "timestamp": "1756857600",
+         "volume": "1.65789"
+        },
+        {
+         "close": "111809",
+         "high": "112580",
+         "low": "109498",
+         "open": "111810",
+         "timestamp": "1756944000",
+         "volume": "1.84850"
+        },
+        {
+         "close": "110821",
+         "high": "113234",
+         "low": "110097",
+         "open": "110812",
+         "timestamp": "1757030400",
+         "volume": "5.91898"
+        },
+        {
+         "close": "110219",
+         "high": "111163",
+         "low": "110040",
+         "open": "110666",
+         "timestamp": "1757116800",
+         "volume": "0.49743"
+        },
+        {
+         "close": "111171",
+         "high": "111445",
+         "low": "110646",
+         "open": "110646",
+         "timestamp": "1757203200",
+         "volume": "0.67476"
+        },
+        {
+         "close": "112387",
+         "high": "112888",
+         "low": "110729",
+         "open": "111052",
+         "timestamp": "1757289600",
+         "volume": "1.33885"
+        },
+        {
+         "close": "111480",
+         "high": "113266",
+         "low": "110945",
+         "open": "111692",
+         "timestamp": "1757376000",
+         "volume": "1.50052"
+        },
+        {
+         "close": "113985",
+         "high": "114333",
+         "low": "111001",
+         "open": "111397",
+         "timestamp": "1757462400",
+         "volume": "1.54826"
+        },
+        {
+         "close": "115176",
+         "high": "115206",
+         "low": "113624",
+         "open": "114057",
+         "timestamp": "1757548800",
+         "volume": "0.47524"
+        },
+        {
+         "close": "116229",
+         "high": "116769",
+         "low": "114956",
+         "open": "116105",
+         "timestamp": "1757635200",
+         "volume": "4.35521"
+        },
+        {
+         "close": "115993",
+         "high": "116214",
+         "low": "115351",
+         "open": "116146",
+         "timestamp": "1757721600",
+         "volume": "1.19239"
+        },
+        {
+         "close": "115401",
+         "high": "116257",
+         "low": "115341",
+         "open": "116062",
+         "timestamp": "1757808000",
+         "volume": "0.16056"
+        },
+        {
+         "close": "115414",
+         "high": "116686",
+         "low": "114558",
+         "open": "115086",
+         "timestamp": "1757894400",
+         "volume": "2.79378"
+        },
+        {
+         "close": "116852",
+         "high": "116982",
+         "low": "114906",
+         "open": "115127",
+         "timestamp": "1757980800",
+         "volume": "2.23378"
+        },
+        {
+         "close": "116492",
+         "high": "117394",
+         "low": "114812",
+         "open": "116841",
+         "timestamp": "1758067200",
+         "volume": "2.77343"
+        },
+        {
+         "close": "116739",
+         "high": "117950",
+         "low": "116350",
+         "open": "116388",
+         "timestamp": "1758153600",
+         "volume": "3.46478"
+        },
+        {
+         "close": "115545",
+         "high": "117405",
+         "low": "115170",
+         "open": "117200",
+         "timestamp": "1758240000",
+         "volume": "6.90982"
+        },
+        {
+         "close": "115871",
+         "high": "116138",
+         "low": "115555",
+         "open": "115705",
+         "timestamp": "1758326400",
+         "volume": "1.46628"
+        },
+        {
+         "close": "115300",
+         "high": "115864",
+         "low": "115300",
+         "open": "115773",
+         "timestamp": "1758412800",
+         "volume": "1.66505"
+        },
+        {
+         "close": "112713",
+         "high": "115266",
+         "low": "111719",
+         "open": "115266",
+         "timestamp": "1758499200",
+         "volume": "8.16590"
+        },
+        {
+         "close": "112103",
+         "high": "113342",
+         "low": "111488",
+         "open": "112911",
+         "timestamp": "1758585600",
+         "volume": "2.51827"
+        },
+        {
+         "close": "113392",
+         "high": "114002",
+         "low": "111801",
+         "open": "112229",
+         "timestamp": "1758672000",
+         "volume": "6.85201"
+        },
+        {
+         "close": "109031",
+         "high": "113300",
+         "low": "108673",
+         "open": "113176",
+         "timestamp": "1758758400",
+         "volume": "8.61251"
+        },
+        {
+         "close": "109716",
+         "high": "110178",
+         "low": "108721",
+         "open": "109200",
+         "timestamp": "1758844800",
+         "volume": "4.77191"
+        },
+        {
+         "close": "109566",
+         "high": "109799",
+         "low": "109138",
+         "open": "109645",
+         "timestamp": "1758931200",
+         "volume": "0.36992"
+        },
+        {
+         "close": "112187",
+         "high": "112382",
+         "low": "109282",
+         "open": "109664",
+         "timestamp": "1759017600",
+         "volume": "0.55919"
+        },
+        {
+         "close": "114102",
+         "high": "114457",
+         "low": "111649",
+         "open": "112277",
+         "timestamp": "1759104000",
+         "volume": "2.62414"
+        }
+       ]
+      }
+     },
+     "headers": {},
+     "queryString": "limit=29&start=1756684800&step=86400"
+    }
+   ]
+  },
+  "/api/v2/ohlc/btcusd/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "data": {
+       "ohlc": [
+        {
+         "close": "93917.00",
+         "high": "93917.00",
+         "low": "93885.00",
+         "open": "93888.00",
+         "timestamp": "1735692660",
+         "volume": "0.98096975"
+        },
+        {
+         "close": "93948.00",
+         "high": "93959.00",
+         "low": "93948.00",
+         "open": "93959.00",
+         "timestamp": "1735692720",
+         "volume": "0.06201994"
+        },
+        {
+         "close": "93994.00",
+         "high": "93994.00",
+         "low": "93930.00",
+         "open": "93940.00",
+         "timestamp": "1735692780",
+         "volume": "0.18346905"
+        },
+        {
+         "close": "94080.00",
+         "high": "94080.00",
+         "low": "93995.00",
+         "open": "93995.00",
+         "timestamp": "1735692840",
+         "volume": "8.11150889"
+        },
+        {
+         "close": "94016.00",
+         "high": "94042.00",
+         "low": "94016.00",
+         "open": "94042.00",
+         "timestamp": "1735692900",
+         "volume": "0.12149823"
+        },
+        {
+         "close": "94010.00",
+         "high": "94020.00",
+         "low": "94003.00",
+         "open": "94004.00",
+         "timestamp": "1735692960",
+         "volume": "0.39644873"
+        },
+        {
+         "close": "94141.00",
+         "high": "94141.00",
+         "low": "94016.00",
+         "open": "94016.00",
+         "timestamp": "1735693020",
+         "volume": "0.99443010"
+        },
+        {
+         "close": "94264.00",
+         "high": "94272.00",
+         "low": "94111.00",
+         "open": "94111.00",
+         "timestamp": "1735693080",
+         "volume": "7.18796461"
+        },
+        {
+         "close": "94211.00",
+         "high": "94237.00",
+         "low": "94209.00",
+         "open": "94237.00",
+         "timestamp": "1735693140",
+         "volume": "0.62961976"
+        },
+        {
+         "close": "94083.00",
+         "high": "94188.00",
+         "low": "94083.00",
+         "open": "94188.00",
+         "timestamp": "1735693200",
+         "volume": "0.02771240"
+        }
+       ],
+       "pair": "BTC/USD"
+      }
+     },
+     "headers": {},
+     "queryString": "end=1735693200&limit=10&start=1735689600&step=60"
+    },
+    {
+     "bodyParams": "",
+     "data": {
+      "data": {
+       "ohlc": [
+        {
+         "close": "93917.00",
+         "high": "93917.00",
+         "low": "93885.00",
+         "open": "93888.00",
+         "timestamp": "1735692660",
+         "volume": "0.98096975"
+        },
+        {
+         "close": "93948.00",
+         "high": "93959.00",
+         "low": "93948.00",
+         "open": "93959.00",
+         "timestamp": "1735692720",
+         "volume": "0.06201994"
+        },
+        {
+         "close": "93994.00",
+         "high": "93994.00",
+         "low": "93930.00",
+         "open": "93940.00",
+         "timestamp": "1735692780",
+         "volume": "0.18346905"
+        },
+        {
+         "close": "94080.00",
+         "high": "94080.00",
+         "low": "93995.00",
+         "open": "93995.00",
+         "timestamp": "1735692840",
+         "volume": "8.11150889"
+        },
+        {
+         "close": "94016.00",
+         "high": "94042.00",
+         "low": "94016.00",
+         "open": "94042.00",
+         "timestamp": "1735692900",
+         "volume": "0.12149823"
+        },
+        {
+         "close": "94010.00",
+         "high": "94020.00",
+         "low": "94003.00",
+         "open": "94004.00",
+         "timestamp": "1735692960",
+         "volume": "0.39644873"
+        },
+        {
+         "close": "94141.00",
+         "high": "94141.00",
+         "low": "94016.00",
+         "open": "94016.00",
+         "timestamp": "1735693020",
+         "volume": "0.99443010"
+        },
+        {
+         "close": "94264.00",
+         "high": "94272.00",
+         "low": "94111.00",
+         "open": "94111.00",
+         "timestamp": "1735693080",
+         "volume": "7.18796461"
+        },
+        {
+         "close": "94211.00",
+         "high": "94237.00",
+         "low": "94209.00",
+         "open": "94237.00",
+         "timestamp": "1735693140",
+         "volume": "0.62961976"
+        },
+        {
+         "close": "94083.00",
+         "high": "94188.00",
+         "low": "94083.00",
+         "open": "94188.00",
+         "timestamp": "1735693200",
+         "volume": "0.02771240"
+        }
+       ],
+       "pair": "BTC/USD"
+      }
+     },
+     "headers": {},
+     "queryString": "end=1735693200&exclude_current_candle=true&limit=10&start=1735689600&step=60"
+    },
+    {
+     "bodyParams": "",
+     "data": {
+      "data": {
+       "ohlc": [
+        {
+         "close": "109244.00",
+         "high": "109907.00",
+         "low": "107270.00",
+         "open": "108268.00",
+         "timestamp": "1756684800",
+         "volume": "1584.06180608"
+        },
+        {
+         "close": "111238.00",
+         "high": "111775.00",
+         "low": "108426.00",
+         "open": "109255.00",
+         "timestamp": "1756771200",
+         "volume": "2118.59829056"
+        },
+        {
+         "close": "111759.00",
+         "high": "112615.00",
+         "low": "110550.00",
+         "open": "111238.00",
+         "timestamp": "1756857600",
+         "volume": "2089.17921268"
+        },
+        {
+         "close": "110747.00",
+         "high": "112223.00",
+         "low": "109343.00",
+         "open": "111758.00",
+         "timestamp": "1756944000",
+         "volume": "1931.55865495"
+        },
+        {
+         "close": "110669.00",
+         "high": "113402.00",
+         "low": "110226.00",
+         "open": "110738.00",
+         "timestamp": "1757030400",
+         "volume": "2214.24201717"
+        },
+        {
+         "close": "110223.00",
+         "high": "111314.00",
+         "low": "110021.00",
+         "open": "110668.00",
+         "timestamp": "1757116800",
+         "volume": "753.36082686"
+        },
+        {
+         "close": "111144.00",
+         "high": "111597.00",
+         "low": "110212.00",
+         "open": "110223.00",
+         "timestamp": "1757203200",
+         "volume": "1147.75813028"
+        },
+        {
+         "close": "112098.00",
+         "high": "112935.00",
+         "low": "110624.00",
+         "open": "111144.00",
+         "timestamp": "1757289600",
+         "volume": "1382.32507241"
+        },
+        {
+         "close": "111531.00",
+         "high": "113279.00",
+         "low": "110768.00",
+         "open": "112097.00",
+         "timestamp": "1757376000",
+         "volume": "1444.08044039"
+        },
+        {
+         "close": "113988.00",
+         "high": "114348.00",
+         "low": "110932.00",
+         "open": "111551.00",
+         "timestamp": "1757462400",
+         "volume": "1623.88652527"
+        },
+        {
+         "close": "115533.00",
+         "high": "115533.00",
+         "low": "113460.00",
+         "open": "113987.00",
+         "timestamp": "1757548800",
+         "volume": "1488.74398210"
+        },
+        {
+         "close": "116108.00",
+         "high": "116805.00",
+         "low": "114770.00",
+         "open": "115533.00",
+         "timestamp": "1757635200",
+         "volume": "2158.42031268"
+        },
+        {
+         "close": "115981.00",
+         "high": "116364.00",
+         "low": "115177.00",
+         "open": "116108.00",
+         "timestamp": "1757721600",
+         "volume": "637.92000888"
+        },
+        {
+         "close": "115342.00",
+         "high": "116216.00",
+         "low": "115190.00",
+         "open": "115980.00",
+         "timestamp": "1757808000",
+         "volume": "709.05249747"
+        },
+        {
+         "close": "115387.00",
+         "high": "116786.00",
+         "low": "114421.00",
+         "open": "115316.00",
+         "timestamp": "1757894400",
+         "volume": "1496.61808415"
+        },
+        {
+         "close": "116837.00",
+         "high": "117006.00",
+         "low": "114776.00",
+         "open": "115389.00",
+         "timestamp": "1757980800",
+         "volume": "1255.43431844"
+        },
+        {
+         "close": "116477.00",
+         "high": "117323.00",
+         "low": "114747.00",
+         "open": "116836.00",
+         "timestamp": "1758067200",
+         "volume": "2153.84805045"
+        },
+        {
+         "close": "117125.00",
+         "high": "117968.00",
+         "low": "116144.00",
+         "open": "116482.00",
+         "timestamp": "1758153600",
+         "volume": "2093.19820754"
+        },
+        {
+         "close": "115702.00",
+         "high": "117506.00",
+         "low": "115144.00",
+         "open": "117124.00",
+         "timestamp": "1758240000",
+         "volume": "1802.70990238"
+        },
+        {
+         "close": "115759.00",
+         "high": "116197.00",
+         "low": "115479.00",
+         "open": "115703.00",
+         "timestamp": "1758326400",
+         "volume": "1111.98890244"
+        },
+        {
+         "close": "115292.00",
+         "high": "115901.00",
+         "low": "115258.00",
+         "open": "115758.00",
+         "timestamp": "1758412800",
+         "volume": "789.19772796"
+        },
+        {
+         "close": "112741.00",
+         "high": "115435.00",
+         "low": "111986.00",
+         "open": "115275.00",
+         "timestamp": "1758499200",
+         "volume": "1951.76217647"
+        },
+        {
+         "close": "112025.00",
+         "high": "113344.00",
+         "low": "111463.00",
+         "open": "112741.00",
+         "timestamp": "1758585600",
+         "volume": "1468.03878727"
+        },
+        {
+         "close": "113339.00",
+         "high": "114005.00",
+         "low": "111115.00",
+         "open": "112025.00",
+         "timestamp": "1758672000",
+         "volume": "1320.90667792"
+        },
+        {
+         "close": "109021.00",
+         "high": "113542.00",
+         "low": "108652.00",
+         "open": "113351.00",
+         "timestamp": "1758758400",
+         "volume": "2615.57202808"
+        },
+        {
+         "close": "109696.00",
+         "high": "110372.00",
+         "low": "108676.00",
+         "open": "109021.00",
+         "timestamp": "1758844800",
+         "volume": "1849.10982840"
+        },
+        {
+         "close": "109679.00",
+         "high": "109789.00",
+         "low": "109130.00",
+         "open": "109694.00",
+         "timestamp": "1758931200",
+         "volume": "475.39719794"
+        },
+        {
+         "close": "112203.00",
+         "high": "112375.00",
+         "low": "109239.00",
+         "open": "109679.00",
+         "timestamp": "1759017600",
+         "volume": "789.14477935"
+        },
+        {
+         "close": "114379.00",
+         "high": "114486.00",
+         "low": "111597.00",
+         "open": "112203.00",
+         "timestamp": "1759104000",
+         "volume": "1866.13986072"
+        }
+       ],
+       "pair": "BTC/USD"
+      }
+     },
+     "headers": {},
+     "queryString": "limit=29&start=1756684800&step=86400"
+    }
+   ]
+  },
+  "/api/v2/open_orders/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "amount": "0.40000000",
+       "amount_at_create": "0.50000000",
+       "client_order_id": "my-order-123",
+       "currency_pair": "BTC/USD",
+       "datetime": "2022-01-31 14:43:15",
+       "id": "1234123412341234",
+       "limit_price": "110.00",
+       "market": "BTC/USD",
+       "price": "100.00",
+       "type": "0"
+      },
+      {
+       "amount": "0.01000",
+       "amount_at_create": "0.01000",
+       "currency_pair": "BTC/USD-PERP",
+       "datetime": "2025-06-16 10:00:00",
+       "id": "1234123412341235",
+       "leverage": "3.00",
+       "margin_mode": "CROSS",
+       "market": "BTC/USD-PERP",
+       "price": "85000",
+       "reduce_only": true,
+       "reserved_margin": "283.33",
+       "stop_price": "84500",
+       "subtype": "STOP_LOSS_LIMIT",
+       "trigger": "LAST_TRADED_PRICE",
+       "type": "1"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/open_orders/btcusd-perp/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "amount": "0.01000",
+       "amount_at_create": "0.01000",
+       "currency_pair": "BTC/USD-PERP",
+       "datetime": "2025-06-16 10:00:00",
+       "id": "1234123412341235",
+       "leverage": "3.00",
+       "margin_mode": "CROSS",
+       "market": "BTC/USD-PERP",
+       "price": "85000",
+       "reduce_only": true,
+       "reserved_margin": "283.33",
+       "stop_price": "84500",
+       "subtype": "STOP_LOSS_LIMIT",
+       "trigger": "LAST_TRADED_PRICE",
+       "type": "1"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/open_orders/btcusd/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "amount": "0.40000000",
+       "amount_at_create": "0.50000000",
+       "client_order_id": "my-order-123",
+       "currency_pair": "BTC/USD",
+       "datetime": "2022-01-31 14:43:15",
+       "id": "1234123412341234",
+       "limit_price": "110.00",
+       "market": "BTC/USD",
+       "price": "100.00",
+       "type": "0"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/open_positions/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "collateral_reserved": "300.00",
+       "cumulative_funding": "-0.90",
+       "cumulative_liquidation_fees": null,
+       "cumulative_price_pnl": "40.00",
+       "cumulative_socialized_loss": null,
+       "cumulative_trading_fees": "1.60",
+       "current_margin": "306.67",
+       "current_value": "840.00",
+       "entry_price": "80000",
+       "entry_value": "800.00",
+       "estimated_closing_fee_amount": "0.34",
+       "estimated_liquidation_price": "55000",
+       "id": "1234567891",
+       "implied_leverage": "2.80",
+       "initial_margin": "266.67",
+       "initial_margin_ratio": "25.00",
+       "leverage": "3.00",
+       "maintenance_margin": "133.33",
+       "maintenance_margin_ratio": "12.50",
+       "margin_mode": "CROSS",
+       "margin_tier": "1",
+       "mark_price": "84000",
+       "market": "BTC/USD-PERP",
+       "market_type": "PERPETUAL",
+       "pnl": "37.50",
+       "pnl_in_settlement": "12.12",
+       "pnl_percentage": "5.00",
+       "pnl_realized": "-2.50",
+       "pnl_settled_since_inception": "-2.50",
+       "pnl_unrealized": "40.00",
+       "settlement_currency": "USD",
+       "side": "LONG",
+       "size": "0.02000",
+       "strike_price": "84000"
+      },
+      {
+       "collateral_reserved": "300.00",
+       "cumulative_funding": "-0.90",
+       "cumulative_liquidation_fees": null,
+       "cumulative_price_pnl": "40.00",
+       "cumulative_socialized_loss": null,
+       "cumulative_trading_fees": "1.60",
+       "current_margin": "306.67",
+       "current_value": "840.00",
+       "entry_price": "80000",
+       "entry_value": "800.00",
+       "estimated_closing_fee_amount": "0.34",
+       "estimated_liquidation_price": "55000",
+       "id": "1234567890",
+       "implied_leverage": "2.80",
+       "initial_margin": "266.67",
+       "initial_margin_ratio": "25.00",
+       "leverage": "3.00",
+       "maintenance_margin": "133.33",
+       "maintenance_margin_ratio": "12.50",
+       "margin_mode": "ISOLATED",
+       "margin_tier": "1",
+       "mark_price": "84000",
+       "market": "BTC/USD-PERP",
+       "market_type": "PERPETUAL",
+       "pnl": "37.50",
+       "pnl_in_settlement": "12.12",
+       "pnl_percentage": "5.00",
+       "pnl_realized": "-2.50",
+       "pnl_settled_since_inception": "-2.50",
+       "pnl_unrealized": "40.00",
+       "settlement_currency": "USD",
+       "side": "SHORT",
+       "size": "0.01000",
+       "strike_price": "84000"
+      },
+      {
+       "collateral_reserved": "300.00",
+       "cumulative_funding": "-0.90",
+       "cumulative_liquidation_fees": null,
+       "cumulative_price_pnl": "40.00",
+       "cumulative_socialized_loss": null,
+       "cumulative_trading_fees": "1.60",
+       "current_margin": "306.67",
+       "current_value": "840.00",
+       "entry_price": "80000",
+       "entry_value": "800.00",
+       "estimated_closing_fee_amount": "0.34",
+       "estimated_liquidation_price": "55000",
+       "id": "1234567892",
+       "implied_leverage": "2.80",
+       "initial_margin": "266.67",
+       "initial_margin_ratio": "25.00",
+       "leverage": "3.00",
+       "maintenance_margin": "133.33",
+       "maintenance_margin_ratio": "12.50",
+       "margin_mode": "CROSS",
+       "margin_tier": "1",
+       "mark_price": "84000",
+       "market": "ETH/USD-PERP",
+       "market_type": "PERPETUAL",
+       "pnl": "37.50",
+       "pnl_in_settlement": "12.12",
+       "pnl_percentage": "5.00",
+       "pnl_realized": "-2.50",
+       "pnl_settled_since_inception": "-2.50",
+       "pnl_unrealized": "40.00",
+       "settlement_currency": "USD",
+       "side": "LONG",
+       "size": "0.500",
+       "strike_price": "84000"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/open_positions/btcusd-perp/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "collateral_reserved": "300.00",
+       "cumulative_funding": "-0.90",
+       "cumulative_liquidation_fees": null,
+       "cumulative_price_pnl": "40.00",
+       "cumulative_socialized_loss": null,
+       "cumulative_trading_fees": "1.60",
+       "current_margin": "306.67",
+       "current_value": "840.00",
+       "entry_price": "80000",
+       "entry_value": "800.00",
+       "estimated_closing_fee_amount": "0.34",
+       "estimated_liquidation_price": "55000",
+       "id": "1234567891",
+       "implied_leverage": "2.80",
+       "initial_margin": "266.67",
+       "initial_margin_ratio": "25.00",
+       "leverage": "3.00",
+       "maintenance_margin": "133.33",
+       "maintenance_margin_ratio": "12.50",
+       "margin_mode": "CROSS",
+       "margin_tier": "1",
+       "mark_price": "84000",
+       "market": "BTC/USD-PERP",
+       "market_type": "PERPETUAL",
+       "pnl": "37.50",
+       "pnl_in_settlement": "12.12",
+       "pnl_percentage": "5.00",
+       "pnl_realized": "-2.50",
+       "pnl_settled_since_inception": "-2.50",
+       "pnl_unrealized": "40.00",
+       "settlement_currency": "USD",
+       "side": "LONG",
+       "size": "0.02000",
+       "strike_price": "84000"
+      },
+      {
+       "collateral_reserved": "300.00",
+       "cumulative_funding": "-0.90",
+       "cumulative_liquidation_fees": null,
+       "cumulative_price_pnl": "40.00",
+       "cumulative_socialized_loss": null,
+       "cumulative_trading_fees": "1.60",
+       "current_margin": "306.67",
+       "current_value": "840.00",
+       "entry_price": "80000",
+       "entry_value": "800.00",
+       "estimated_closing_fee_amount": "0.34",
+       "estimated_liquidation_price": "55000",
+       "id": "1234567890",
+       "implied_leverage": "2.80",
+       "initial_margin": "266.67",
+       "initial_margin_ratio": "25.00",
+       "leverage": "3.00",
+       "maintenance_margin": "133.33",
+       "maintenance_margin_ratio": "12.50",
+       "margin_mode": "ISOLATED",
+       "margin_tier": "1",
+       "mark_price": "84000",
+       "market": "BTC/USD-PERP",
+       "market_type": "PERPETUAL",
+       "pnl": "37.50",
+       "pnl_in_settlement": "12.12",
+       "pnl_percentage": "5.00",
+       "pnl_realized": "-2.50",
+       "pnl_settled_since_inception": "-2.50",
+       "pnl_unrealized": "40.00",
+       "settlement_currency": "USD",
+       "side": "SHORT",
+       "size": "0.01000",
+       "strike_price": "84000"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/order_book/btcusd-perp/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "asks": [
+       [
+        "84259",
+        "0.45819"
+       ],
+       [
+        "84261",
+        "0.01186"
+       ],
+       [
+        "84264",
+        "0.89005"
+       ],
+       [
+        "84268",
+        "1.00869"
+       ],
+       [
+        "84270",
+        "0.00023"
+       ],
+       [
+        "84271",
+        "0.11599"
+       ],
+       [
+        "84272",
+        "1.67263"
+       ],
+       [
+        "84279",
+        "0.13703"
+       ],
+       [
+        "84280",
+        "3.05205"
+       ],
+       [
+        "84285",
+        "0.54459"
+       ]
+      ],
+      "bids": [
+       [
+        "84258",
+        "0.33625"
+       ],
+       [
+        "84257",
+        "0.27979"
+       ],
+       [
+        "84252",
+        "1.71887"
+       ],
+       [
+        "84249",
+        "0.89021"
+       ],
+       [
+        "84240",
+        "0.11599"
+       ],
+       [
+        "84239",
+        "0.13703"
+       ],
+       [
+        "84238",
+        "0.59355"
+       ],
+       [
+        "84236",
+        "1.67322"
+       ],
+       [
+        "84235",
+        "0.80525"
+       ],
+       [
+        "84233",
+        "6.52000"
+       ]
+      ],
+      "microtimestamp": "1790317277763643",
+      "timestamp": "1790317277"
+     },
+     "headers": {},
+     "queryString": "group=1"
+    }
+   ]
+  },
+  "/api/v2/order_book/btcusd/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "asks": [
+       [
+        "84250.33",
+        "0.23000000"
+       ],
+       [
+        "84250.33",
+        "0.00237395"
+       ],
+       [
+        "84250.33",
+        "0.33829229"
+       ],
+       [
+        "84250.33",
+        "0.00020255"
+       ],
+       [
+        "84250.90",
+        "0.12500000"
+       ],
+       [
+        "84251.32",
+        "0.05000000"
+       ],
+       [
+        "84251.57",
+        "0.34721322"
+       ],
+       [
+        "84252.11",
+        "0.05934570"
+       ],
+       [
+        "84254.73",
+        "0.34721322"
+       ],
+       [
+        "84255.11",
+        "0.25000000"
+       ]
+      ],
+      "bids": [
+       [
+        "84250.32",
+        "0.12500000"
+       ],
+       [
+        "84250.32",
+        "0.00296735"
+       ],
+       [
+        "84250.32",
+        "0.33829229"
+       ],
+       [
+        "84249.36",
+        "0.33829229"
+       ],
+       [
+        "84248.68",
+        "0.05000000"
+       ],
+       [
+        "84247.71",
+        "0.05222073"
+       ],
+       [
+        "84247.70",
+        "0.06250000"
+       ],
+       [
+        "84247.56",
+        "0.06250000"
+       ],
+       [
+        "84246.63",
+        "0.25000000"
+       ],
+       [
+        "84246.58",
+        "0.00296748"
+       ]
+      ],
+      "microtimestamp": "1790317271348059",
+      "timestamp": "1790317271"
+     },
+     "headers": {},
+     "queryString": "group=0"
+    },
+    {
+     "bodyParams": "",
+     "data": {
+      "asks": [
+       [
+        "84250.33",
+        "0.57086879"
+       ],
+       [
+        "84250.90",
+        "0.12500000"
+       ],
+       [
+        "84251.32",
+        "0.05000000"
+       ],
+       [
+        "84251.57",
+        "0.34721322"
+       ],
+       [
+        "84252.11",
+        "0.05934570"
+       ],
+       [
+        "84254.73",
+        "0.34721322"
+       ],
+       [
+        "84255.11",
+        "0.25000000"
+       ],
+       [
+        "84255.43",
+        "0.00593535"
+       ],
+       [
+        "84257.79",
+        "0.07200289"
+       ],
+       [
+        "84261.04",
+        "0.07916110"
+       ]
+      ],
+      "bids": [
+       [
+        "84250.32",
+        "0.46625964"
+       ],
+       [
+        "84249.36",
+        "0.33829229"
+       ],
+       [
+        "84248.68",
+        "0.05000000"
+       ],
+       [
+        "84247.71",
+        "0.05222073"
+       ],
+       [
+        "84247.70",
+        "0.06250000"
+       ],
+       [
+        "84247.56",
+        "0.06250000"
+       ],
+       [
+        "84246.62",
+        "0.25000000"
+       ],
+       [
+        "84246.58",
+        "0.00296748"
+       ],
+       [
+        "84246.28",
+        "0.00593535"
+       ],
+       [
+        "84245.08",
+        "0.06250000"
+       ]
+      ],
+      "microtimestamp": "1790317272953412",
+      "timestamp": "1790317272"
+     },
+     "headers": {},
+     "queryString": "group=1"
+    },
+    {
+     "bodyParams": "",
+     "data": {
+      "asks": [
+       [
+        "84250.33",
+        "0.23000000",
+        "2054071468728320"
+       ],
+       [
+        "84250.33",
+        "0.00237395",
+        "2054071480967168"
+       ],
+       [
+        "84250.33",
+        "0.33829229",
+        "2054071483625473"
+       ],
+       [
+        "84250.33",
+        "0.00020255",
+        "2054071483645960"
+       ],
+       [
+        "84250.90",
+        "0.12500000",
+        "2054071467606017"
+       ],
+       [
+        "84251.32",
+        "0.05000000",
+        "2054071472578565"
+       ],
+       [
+        "84251.57",
+        "0.34721322",
+        "2054071484678148"
+       ],
+       [
+        "84252.11",
+        "0.05934570",
+        "2054071484198914"
+       ],
+       [
+        "84254.73",
+        "0.34721322",
+        "2054071485313025"
+       ],
+       [
+        "84255.11",
+        "0.25000000",
+        "2054071467606016"
+       ]
+      ],
+      "bids": [
+       [
+        "84250.32",
+        "0.12500000",
+        "2054071468261386"
+       ],
+       [
+        "84250.32",
+        "0.00296735",
+        "2054071479545865"
+       ],
+       [
+        "84250.32",
+        "0.33829229",
+        "2054071481147395"
+       ],
+       [
+        "84249.36",
+        "0.33829229",
+        "2054071467773953"
+       ],
+       [
+        "84248.68",
+        "0.05000000",
+        "2054071468253184"
+       ],
+       [
+        "84247.71",
+        "0.05222073",
+        "2054071480033281"
+       ],
+       [
+        "84247.70",
+        "0.06250000",
+        "2054071467454466"
+       ],
+       [
+        "84247.56",
+        "0.06250000",
+        "2054071467454468"
+       ],
+       [
+        "84246.61",
+        "0.25000000",
+        "2054071500382208"
+       ],
+       [
+        "84246.58",
+        "0.00296748",
+        "2054071479537665"
+       ]
+      ],
+      "microtimestamp": "1790317274758218",
+      "timestamp": "1790317274"
+     },
+     "headers": {},
+     "queryString": "group=2"
+    }
+   ]
+  },
+  "/api/v2/order_data/": {
+   "POST": [
+    {
+     "bodyParams": "market=BTC%2FUSD",
+     "data": [
+      {
+       "data": {
+        "amount": 0.5,
+        "amount_at_create": "0.5",
+        "amount_str": "0.5",
+        "amount_traded": "0",
+        "datetime": "1643698764",
+        "id": 1458532827766784,
+        "id_str": "1458532827766784",
+        "is_liquidation": false,
+        "microtimestamp": "1643698764000000",
+        "order_subtype": 0,
+        "order_type": 0,
+        "price": 50000,
+        "price_str": "50000.00"
+       },
+       "event": "order_created",
+       "event_id": "019f4ac8-1234-abcd-af00-3e9012000020",
+       "order_source": "orderbook"
+      }
+     ],
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/order_status/": {
+   "POST": [
+    {
+     "bodyParams": "id=1458532827766784",
+     "data": {
+      "amount_remaining": "0.30000000",
+      "client_order_id": "my-order-123",
+      "datetime": "2022-01-31 14:43:15",
+      "id": 1458532827766784,
+      "market": "BTC/USD",
+      "status": "Open",
+      "transactions": [
+       {
+        "btc": "0.10000000",
+        "datetime": "2022-01-31 14:45:15.322000",
+        "fee": "8.00",
+        "price": "20000.00",
+        "tid": 209895701,
+        "type": 2,
+        "usd": "-2000.00"
+       },
+       {
+        "btc": "0.10000000",
+        "datetime": "2022-01-31 14:46:15",
+        "fee": "8.04",
+        "price": "20100.00",
+        "tid": 209895702,
+        "type": 2,
+        "usd": "-2010.00"
+       }
+      ],
+      "type": "0"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    },
+    {
+     "bodyParams": "client_order_id=my-order-123&omit_transactions=True",
+     "data": {
+      "amount_remaining": "0.30000000",
+      "client_order_id": "my-order-123",
+      "datetime": "2022-01-31 14:43:15",
+      "id": 1458532827766784,
+      "market": "BTC/USD",
+      "status": "Open",
+      "transactions": [],
+      "type": "0"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    },
+    {
+     "bodyParams": "id=1458532827766785",
+     "data": {
+      "amount_remaining": "0.04000",
+      "datetime": "2025-06-16 10:00:00.123000",
+      "id": 1458532827766785,
+      "leverage": "3.1",
+      "margin_mode": "ISOLATED",
+      "market": "BTC/USD-PERP",
+      "status": "Canceled",
+      "stop_price": "83500",
+      "subtype": "STOP_LOSS_LIMIT",
+      "transactions": [
+       {
+        "btc": "-0.01000",
+        "datetime": "2025-06-16 10:01:00",
+        "fee": "0.34",
+        "price": "84000",
+        "tid": 209895703,
+        "type": 2,
+        "usd": "840.00"
+       }
+      ],
+      "trigger": "MARK_PRICE",
+      "type": "1"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    },
+    {
+     "bodyParams": "id=1453282316578816",
+     "data": {
+      "amount_remaining": "0.02000000",
+      "datetime": "2025-10-17 14:23:01",
+      "id": 1453282316578816,
+      "market": "BTC/USD",
+      "status": "Open",
+      "transactions": [],
+      "type": "0"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    },
+    {
+     "bodyParams": "client_order_id=my-order-123",
+     "data": {
+      "amount_remaining": "0.02000000",
+      "client_order_id": "my-order-123",
+      "datetime": "2025-10-17 14:23:01",
+      "id": 1453282316578816,
+      "market": "BTC/USD",
+      "status": "Open",
+      "transactions": [],
+      "type": "0"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/position_history/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "amount_delta": "0.01000",
+       "cumulative_funding": "-0.40",
+       "cumulative_liquidation_fees": "0",
+       "cumulative_price_pnl": "42.00",
+       "cumulative_socialized_loss": "0",
+       "cumulative_trading_fees": "1.60",
+       "entry_price": "80000",
+       "exit_price": "84000",
+       "id": "1234567880",
+       "leverage": "3.00",
+       "margin_mode": "ISOLATED",
+       "market": "BTC/USD-PERP",
+       "market_type": "PERPETUAL",
+       "pnl": "40.00",
+       "pnl_currency": "USD",
+       "pnl_percentage": "5.00",
+       "pnl_realized": "40.00",
+       "pnl_settled": "40.00",
+       "settlement_price": "84000",
+       "status": "SETTLED",
+       "time_closed": "1750154400000000",
+       "time_opened": "1750068000000000"
+      }
+     ],
+     "headers": {},
+     "queryString": "limit=10&sort=desc"
+    }
+   ]
+  },
+  "/api/v2/position_history/btcusd-perp/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "amount_delta": "0.01000",
+       "cumulative_funding": "-0.40",
+       "cumulative_liquidation_fees": "0",
+       "cumulative_price_pnl": "42.00",
+       "cumulative_socialized_loss": "0",
+       "cumulative_trading_fees": "1.60",
+       "entry_price": "80000",
+       "exit_price": "84000",
+       "id": "1234567880",
+       "leverage": "3.00",
+       "margin_mode": "ISOLATED",
+       "market": "BTC/USD-PERP",
+       "market_type": "PERPETUAL",
+       "pnl": "40.00",
+       "pnl_currency": "USD",
+       "pnl_percentage": "5.00",
+       "pnl_realized": "40.00",
+       "pnl_settled": "40.00",
+       "settlement_price": "84000",
+       "status": "SETTLED",
+       "time_closed": "1750154400000000",
+       "time_opened": "1750068000000000"
+      }
+     ],
+     "headers": {},
+     "queryString": "since_id=1234567870"
+    }
+   ]
+  },
+  "/api/v2/position_settlement_transactions/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "fees_component_liquidation": "0",
+       "fees_component_trading": "0.34",
+       "margin_mode": "ISOLATED",
+       "market": "BTC/USD-PERP",
+       "market_type": "PERPETUAL",
+       "pnl_component_fees": "-0.34",
+       "pnl_component_funding": "-0.04",
+       "pnl_component_price": "12.50",
+       "pnl_component_socialized_loss": "0",
+       "pnl_currency": "USD",
+       "pnl_settled": "12.12",
+       "position_id": "1234567890",
+       "settlement_price": "84000",
+       "settlement_time": 1750089600,
+       "settlement_type": "PERIODIC",
+       "size": "0.01000",
+       "strike_price": "84000",
+       "transaction_id": "123123"
+      }
+     ],
+     "headers": {},
+     "queryString": "limit=10"
+    }
+   ]
+  },
+  "/api/v2/position_settlement_transactions/123123/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "fees_component_liquidation": "0",
+       "fees_component_trading": "0.34",
+       "margin_mode": "ISOLATED",
+       "market": "BTC/USD-PERP",
+       "market_type": "PERPETUAL",
+       "pnl_component_fees": "-0.34",
+       "pnl_component_funding": "-0.04",
+       "pnl_component_price": "12.50",
+       "pnl_component_socialized_loss": "0",
+       "pnl_currency": "USD",
+       "pnl_settled": "12.12",
+       "position_id": "1234567890",
+       "settlement_price": "84000",
+       "settlement_time": 1750089600,
+       "settlement_type": "PERIODIC",
+       "size": "0.01000",
+       "strike_price": "84000",
+       "transaction_id": "123123"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/position_status/1234567890/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "collateral_reserved": "300.00",
+      "cumulative_funding": "-0.90",
+      "cumulative_liquidation_fees": null,
+      "cumulative_price_pnl": "40.00",
+      "cumulative_socialized_loss": null,
+      "cumulative_trading_fees": "1.60",
+      "current_margin": "306.67",
+      "current_value": "840.00",
+      "entry_price": "80000",
+      "entry_value": "800.00",
+      "estimated_closing_fee_amount": "0.34",
+      "estimated_liquidation_price": "55000",
+      "id": "1234567890",
+      "implied_leverage": "2.80",
+      "initial_margin": "266.67",
+      "initial_margin_ratio": "25.00",
+      "leverage": "3.00",
+      "maintenance_margin": "133.33",
+      "maintenance_margin_ratio": "12.50",
+      "margin_mode": "ISOLATED",
+      "margin_tier": "1",
+      "mark_price": "84000",
+      "market": "BTC/USD-PERP",
+      "market_type": "PERPETUAL",
+      "pnl": "37.50",
+      "pnl_in_settlement": "12.12",
+      "pnl_percentage": "5.00",
+      "pnl_realized": "-2.50",
+      "pnl_settled_since_inception": "-2.50",
+      "pnl_unrealized": "40.00",
+      "settlement_currency": "USD",
+      "side": "SHORT",
+      "size": "0.01000",
+      "status": "OPEN",
+      "strike_price": "84000",
+      "time_opened": "1750068000000000"
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/replace_order/": {
+   "POST": [
+    {
+     "bodyParams": "amount=0.02&id=1453282316578816&price=2100.45",
+     "data": {
+      "amount": "0.02000000",
+      "datetime": "2025-10-17T14:23:01.725000Z",
+      "market": "BTC/USD",
+      "order_id": 1453282316578817,
+      "order_type": "0",
+      "orig_client_order_id": null,
+      "orig_order_id": 1453282316578816,
+      "price": "2100.45",
+      "status": "Open"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    },
+    {
+     "bodyParams": "amount=0.02&client_order_id=my-order-456&orig_client_order_id=my-order-123&price=2100.45",
+     "data": {
+      "amount": "0.02000000",
+      "datetime": "2025-10-17T14:23:01.725000Z",
+      "market": "BTC/USD",
+      "order_id": 1453282316578817,
+      "order_type": "0",
+      "orig_client_order_id": "my-order-123",
+      "orig_order_id": 1453282316578816,
+      "price": "2100.45",
+      "status": "Open"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/revoke_all_api_keys/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "revoked_api_keys": [
+       "rkBWB2SMjCyU4lJKQvjRNwszMr11kSRU",
+       "beXTolq77X3GU70rpmBNjwZw3mwpuiSs"
+      ]
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/ripple_address/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "address": "rvYAfWj5gh67oV6fW32ZzP3Aw4Eubs59B",
+      "destination_tag": 89473951
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/ripple_withdrawal/": {
+   "POST": [
+    {
+     "bodyParams": "address=rvYAfWj5gh67oV6fW32ZzP3Aw4Eubs59B&amount=123&currency=USD",
+     "data": {
+      "id": 2
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/sell/instant/btcusd/": {
+   "POST": [
+    {
+     "bodyParams": "amount=100&amount_in_counter=True",
+     "data": {
+      "amount": "0.00119048",
+      "datetime": "2022-01-31 14:43:15.796000",
+      "id": "1234123412341240",
+      "market": "BTC/USD",
+      "price": "84000.00",
+      "type": "1"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/sell/market/btcusd-perp/": {
+   "POST": [
+    {
+     "bodyParams": "amount=0.01&leverage=3&margin_mode=CROSS",
+     "data": {
+      "amount": "0.01000",
+      "datetime": "2022-01-31 14:43:15.796000",
+      "id": "1234123412341242",
+      "leverage": "3",
+      "margin_mode": "CROSS",
+      "market": "BTC/USD-PERP",
+      "price": "84000",
+      "subtype": "MARKET",
+      "type": "1"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    },
+    {
+     "bodyParams": "amount=0.01&leverage=2&margin_mode=CROSS&reduce_only=True&stop_price=19000&subtype=STOP_LOSS&trigger=MARK_PRICE",
+     "data": {
+      "amount": "0.01000",
+      "datetime": "2022-01-31 14:43:15.796000",
+      "id": "1234123412341243",
+      "leverage": "2",
+      "margin_mode": "CROSS",
+      "market": "BTC/USD-PERP",
+      "price": "0",
+      "stop_price": "19000",
+      "subtype": "STOP_LOSS",
+      "trigger": "MARK_PRICE",
+      "type": "1"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    },
+    {
+     "bodyParams": "activation_price=21000&amount=0.01&leverage=2&margin_mode=CROSS&reduce_only=True&subtype=TRAILING_STOP_LOSS&trailing_delta=500&trigger=LAST_TRADED_PRICE",
+     "data": {
+      "activation_price": "21000",
+      "amount": "0.01000",
+      "datetime": "2022-01-31 14:43:15.796000",
+      "id": "1234123412341246",
+      "leverage": "2",
+      "margin_mode": "CROSS",
+      "market": "BTC/USD-PERP",
+      "price": "0",
+      "subtype": "TRAILING_STOP_LOSS",
+      "trailing_delta": 500,
+      "trigger": "LAST_TRADED_PRICE",
+      "type": "1"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/sell/market/btcusd/": {
+   "POST": [
+    {
+     "bodyParams": "amount=0.1",
+     "data": {
+      "amount": "0.10000000",
+      "datetime": "2022-01-31 14:43:15.796000",
+      "id": "1234123412341238",
+      "market": "BTC/USD",
+      "price": "84000.00",
+      "type": "1"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/ticker/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "ask": "84250.33",
+       "bid": "84250.32",
+       "high": "84900.00",
+       "last": "84246.67",
+       "low": "82873.04",
+       "market": "BTC/USD",
+       "market_type": "SPOT",
+       "open": "84383.03",
+       "open_24": "84110.88",
+       "pair": "BTC/USD",
+       "percent_change_24": "0.16",
+       "side": "1",
+       "timestamp": "1790317267",
+       "volume": "1588.01930719",
+       "vwap": "84052.46"
+      },
+      {
+       "ask": "74008.47",
+       "bid": "74006.30",
+       "high": "74677.23",
+       "last": "74013.59",
+       "low": "72851.01",
+       "market": "BTC/EUR",
+       "market_type": "SPOT",
+       "open": "74284.00",
+       "open_24": "73880.26",
+       "pair": "BTC/EUR",
+       "percent_change_24": "0.18",
+       "side": "0",
+       "timestamp": "1790317266",
+       "volume": "67.94935832",
+       "vwap": "73821.16"
+      },
+      {
+       "ask": "1.13843",
+       "bid": "1.13840",
+       "high": "1.13947",
+       "index_price": "1.13839",
+       "last": "1.13838",
+       "low": "1.13580",
+       "market": "EUR/USD",
+       "market_type": "SPOT",
+       "open": "1.13725",
+       "open_24": "1.13863",
+       "pair": "EUR/USD",
+       "percent_change_24": "-0.02",
+       "side": "0",
+       "timestamp": "1790317266",
+       "volume": "1082957.27018",
+       "vwap": "1.13743"
+      },
+      {
+       "ask": "1.53542",
+       "bid": "1.53533",
+       "high": "1.56000",
+       "last": "1.53531",
+       "low": "1.45150",
+       "market": "XRP/USD",
+       "market_type": "SPOT",
+       "open": "1.53406",
+       "open_24": "1.50412",
+       "pair": "XRP/USD",
+       "percent_change_24": "2.07",
+       "side": "0",
+       "timestamp": "1790317267",
+       "volume": "32420724.64317429",
+       "vwap": "1.51558"
+      },
+      {
+       "ask": "1.34862",
+       "bid": "1.34860",
+       "high": "1.37171",
+       "last": "1.34862",
+       "low": "1.27724",
+       "market": "XRP/EUR",
+       "market_type": "SPOT",
+       "open": "1.34861",
+       "open_24": "1.32015",
+       "pair": "XRP/EUR",
+       "percent_change_24": "2.16",
+       "side": "0",
+       "timestamp": "1790317267",
+       "volume": "3597707.87809585",
+       "vwap": "1.33164"
+      },
+      {
+       "ask": "0.00084832",
+       "bid": "0.00084755",
+       "high": "0.00088334",
+       "last": "0.00084521",
+       "low": "0.00078716",
+       "market": "LTC/BTC",
+       "market_type": "SPOT",
+       "open": "0.00085198",
+       "open_24": "0.00080500",
+       "pair": "LTC/BTC",
+       "percent_change_24": "5.00",
+       "side": "0",
+       "timestamp": "1790317266",
+       "volume": "6396.00777238",
+       "vwap": "0.00084231"
+      },
+      {
+       "ask": "71.456",
+       "bid": "71.431",
+       "high": "79.380",
+       "last": "71.437",
+       "low": "65.545",
+       "market": "LTC/USD",
+       "market_type": "SPOT",
+       "open": "71.903",
+       "open_24": "67.448",
+       "pair": "LTC/USD",
+       "percent_change_24": "5.91",
+       "side": "1",
+       "timestamp": "1790317266",
+       "volume": "200087.43633111",
+       "vwap": "71.268"
+      },
+      {
+       "ask": "2682.07",
+       "bid": "2682.06",
+       "high": "2704.84",
+       "last": "2681.55",
+       "low": "2627.44",
+       "market": "ETH/USD",
+       "market_type": "SPOT",
+       "open": "2687.57",
+       "open_24": "2685.78",
+       "pair": "ETH/USD",
+       "percent_change_24": "-0.16",
+       "side": "0",
+       "timestamp": "1790317266",
+       "volume": "9037.896310",
+       "vwap": "2671.66"
+      },
+      {
+       "ask": "84261",
+       "bid": "84260",
+       "high": "84922",
+       "index_price": "84241.79066666667",
+       "last": "84055",
+       "low": "82895",
+       "mark_price": "84250.99780466",
+       "market": "BTC/USD-PERP",
+       "market_type": "PERPETUAL",
+       "open": "84431",
+       "open_24": "84221",
+       "open_interest": "48.09714",
+       "open_interest_value": "4052232.0365504246724",
+       "pair": "BTC/USD-PERP",
+       "percent_change_24": "-0.20",
+       "side": "0",
+       "timestamp": "1790317267",
+       "volume": "64.26666",
+       "vwap": "84071"
+      },
+      {
+       "ask": "2682.0",
+       "bid": "2681.9",
+       "high": "2703.4",
+       "index_price": "2681.516428571428",
+       "last": "2671.4",
+       "low": "2626.9",
+       "mark_price": "2681.44756956",
+       "market": "ETH/USD-PERP",
+       "market_type": "PERPETUAL",
+       "open": "2687.0",
+       "open_24": "2690.0",
+       "open_interest": "2389.903",
+       "open_interest_value": "6408399.59083415268",
+       "pair": "ETH/USD-PERP",
+       "percent_change_24": "-0.69",
+       "side": "1",
+       "timestamp": "1790317267",
+       "volume": "1801.733",
+       "vwap": "2672.5"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/ticker/btcusd-perp/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "ask": "84261",
+      "bid": "84260",
+      "high": "84922",
+      "index_price": "84240.324",
+      "last": "84055",
+      "low": "82895",
+      "mark_price": "84249.73980309",
+      "market_type": "PERPETUAL",
+      "open": "84431",
+      "open_24": "84221",
+      "open_interest": "48.09714",
+      "open_interest_value": "4052171.5302727921626",
+      "percent_change_24": "-0.20",
+      "side": "0",
+      "timestamp": "1790317270",
+      "volume": "64.26666",
+      "vwap": "84071"
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/ticker/btcusd/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "ask": "84250.33",
+      "bid": "84250.32",
+      "high": "84900.00",
+      "last": "84246.67",
+      "low": "82873.04",
+      "market_type": "SPOT",
+      "open": "84383.03",
+      "open_24": "84118.33",
+      "percent_change_24": "0.15",
+      "side": "1",
+      "timestamp": "1790317268",
+      "volume": "1588.01336151",
+      "vwap": "84052.46"
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/ticker_hour/btcusd-perp/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "ask": "84261",
+      "bid": "84260",
+      "high": "84114",
+      "index_price": "84240.324",
+      "last": "84055",
+      "low": "84055",
+      "mark_price": "84249.73980309",
+      "market_type": "PERPETUAL",
+      "open": "84114",
+      "open_24": "",
+      "open_interest": "48.09714",
+      "open_interest_value": "4052171.5302727921626",
+      "percent_change_24": "",
+      "side": "0",
+      "timestamp": "1790317270",
+      "volume": "0.54543",
+      "vwap": "84107"
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/ticker_hour/btcusd/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "ask": "84250.33",
+      "bid": "84250.32",
+      "high": "84263.32",
+      "last": "84246.67",
+      "low": "83966.76",
+      "market_type": "SPOT",
+      "open": "84175.39",
+      "open_24": "",
+      "percent_change_24": "",
+      "side": "1",
+      "timestamp": "1790317270",
+      "volume": "14.90884959",
+      "vwap": "84056.79"
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/trade_history/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "amount": "0.00400",
+       "datetime": "2025-06-16 10:01:00.849000",
+       "fee": "0.13440",
+       "fee_currency": "USD",
+       "leverage": "3.00",
+       "liquidation_fee": "0",
+       "margin_mode": "ISOLATED",
+       "market": "BTC/USD-PERP",
+       "order_id": "1234123412341235",
+       "position_id": "1234567890",
+       "price": "84000",
+       "side": "SELL",
+       "trade_id": "1234123412341300",
+       "trade_uti": "4851007IRIW87EC5H6978f171f98ee8973c09fecb910a08d173f",
+       "type": "TRADE"
+      },
+      {
+       "amount": "0.00600",
+       "datetime": "2025-06-16 10:01:01",
+       "fee": "0.20162",
+       "fee_currency": "USD",
+       "leverage": "3.00",
+       "liquidation_fee": "0",
+       "margin_mode": "ISOLATED",
+       "market": "BTC/USD-PERP",
+       "order_id": "1234123412341235",
+       "position_id": "1234567890",
+       "price": "84010",
+       "side": "SELL",
+       "trade_id": "1234123412341301",
+       "trade_uti": "4851007IRIW87EC5H6978f171f98ee8973c09fecb910a08d173f",
+       "type": "TRADE"
+      }
+     ],
+     "headers": {},
+     "queryString": "limit=10&order_id=1234123412341235&sort=asc"
+    }
+   ]
+  },
+  "/api/v2/trade_history/btcusd-perp/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "amount": "0.01000",
+       "datetime": "2025-06-15 09:00:00",
+       "fee": "0.08000",
+       "fee_currency": "USD",
+       "leverage": "3.00",
+       "liquidation_fee": "0",
+       "margin_mode": "ISOLATED",
+       "market": "BTC/USD-PERP",
+       "order_id": "1234123412341241",
+       "position_id": "1234567890",
+       "price": "20000",
+       "side": "BUY",
+       "trade_id": "1234123412341302",
+       "trade_uti": "4851007IRIW87EC5H6978f171f98ee8973c09fecb910a08d173f",
+       "type": "TRADE"
+      },
+      {
+       "amount": "0.00400",
+       "datetime": "2025-06-16 10:01:00.849000",
+       "fee": "0.13440",
+       "fee_currency": "USD",
+       "leverage": "3.00",
+       "liquidation_fee": "0",
+       "margin_mode": "ISOLATED",
+       "market": "BTC/USD-PERP",
+       "order_id": "1234123412341235",
+       "position_id": "1234567890",
+       "price": "84000",
+       "side": "SELL",
+       "trade_id": "1234123412341300",
+       "trade_uti": "4851007IRIW87EC5H6978f171f98ee8973c09fecb910a08d173f",
+       "type": "TRADE"
+      },
+      {
+       "amount": "0.00600",
+       "datetime": "2025-06-16 10:01:01",
+       "fee": "0.20162",
+       "fee_currency": "USD",
+       "leverage": "3.00",
+       "liquidation_fee": "0",
+       "margin_mode": "ISOLATED",
+       "market": "BTC/USD-PERP",
+       "order_id": "1234123412341235",
+       "position_id": "1234567890",
+       "price": "84010",
+       "side": "SELL",
+       "trade_id": "1234123412341301",
+       "trade_uti": "4851007IRIW87EC5H6978f171f98ee8973c09fecb910a08d173f",
+       "type": "TRADE"
+      }
+     ],
+     "headers": {},
+     "queryString": "limit=1000&sort=asc"
+    }
+   ]
+  },
+  "/api/v2/transactions/btcusd-perp/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "amount": "0.00023",
+       "date": "1790316970",
+       "price": "84055",
+       "tid": "2005549116544794624",
+       "type": "0"
+      },
+      {
+       "amount": "0.54497",
+       "date": "1790316596",
+       "price": "84107",
+       "tid": "2005547547522777089",
+       "type": "1"
+      },
+      {
+       "amount": "0.00023",
+       "date": "1790316596",
+       "price": "84114",
+       "tid": "2005547547522777088",
+       "type": "1"
+      },
+      {
+       "amount": "0.00023",
+       "date": "1790314240",
+       "price": "84153",
+       "tid": "2005537666656911360",
+       "type": "1"
+      },
+      {
+       "amount": "0.14698",
+       "date": "1790314240",
+       "price": "84164",
+       "tid": "2005537666015182848",
+       "type": "1"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/transactions/btcusd/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "amount": "0.05934952",
+       "date": "1790317257",
+       "price": "84246.67",
+       "tid": "642950935",
+       "type": "1"
+      },
+      {
+       "amount": "0.00296744",
+       "date": "1790317257",
+       "price": "84247.79",
+       "tid": "642950934",
+       "type": "1"
+      },
+      {
+       "amount": "0.00593528",
+       "date": "1790317257",
+       "price": "84250.32",
+       "tid": "642950932",
+       "type": "1"
+      },
+      {
+       "amount": "0.00005993",
+       "date": "1790317257",
+       "price": "84250.33",
+       "tid": "642950928",
+       "type": "0"
+      },
+      {
+       "amount": "0.00108000",
+       "date": "1790317248",
+       "price": "84250.32",
+       "tid": "642950919",
+       "type": "1"
+      }
+     ],
+     "headers": {},
+     "queryString": ""
+    },
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "amount": "0.05934952",
+       "date": "1790317257",
+       "price": "84246.67",
+       "tid": "642950935",
+       "type": "1"
+      },
+      {
+       "amount": "0.00296744",
+       "date": "1790317257",
+       "price": "84247.79",
+       "tid": "642950934",
+       "type": "1"
+      },
+      {
+       "amount": "0.00593528",
+       "date": "1790317257",
+       "price": "84250.32",
+       "tid": "642950932",
+       "type": "1"
+      },
+      {
+       "amount": "0.00005993",
+       "date": "1790317257",
+       "price": "84250.33",
+       "tid": "642950928",
+       "type": "0"
+      },
+      {
+       "amount": "0.00108000",
+       "date": "1790317248",
+       "price": "84250.32",
+       "tid": "642950919",
+       "type": "1"
+      }
+     ],
+     "headers": {},
+     "queryString": "time=hour"
+    }
+   ]
+  },
+  "/api/v2/transfer-from-main/": {
+   "POST": [
+    {
+     "bodyParams": "amount=10&currency=BTC&subAccount=990129",
+     "data": {
+      "status": "ok"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/transfer-to-main/": {
+   "POST": [
+    {
+     "bodyParams": "amount=10&currency=BTC&subAccount=990129",
+     "data": {
+      "status": "ok"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    },
+    {
+     "bodyParams": "amount=10000&currency=BTC&subAccount=1234567",
+     "data": {
+      "reason": "Sub account with identifier \"1234567\" does not exist.",
+      "status": "error"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/travel_rule/address_verification/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "address": "bc1qk0jareu4jytc0cfrhr5wgshsq8282awpavfahc",
+      "method": "satoshi_test",
+      "network": "bitcoin",
+      "revoked_at": null,
+      "verified": true,
+      "verified_at": "2026-05-14T10:00:00Z"
+     },
+     "headers": {},
+     "queryString": "address=bc1qk0jareu4jytc0cfrhr5wgshsq8282awpavfahc&network=bitcoin"
+    }
+   ]
+  },
+  "/api/v2/travel_rule/addresses/": {
+   "POST": [
+    {
+     "bodyParams": "address=bc1qk0jareu4jytc0cfrhr5wgshsq8282awpavfahc&contact_thirdparty=true&contact_uuid=258b8c23-48c0-4916-bba9-0dd47bcdd7cf&network=bitcoin&vasp_uuid=48feffe5-a5d0-44fe-bf4c-734e7d721249",
+     "data": {
+      "address": "bc1qk0jareu4jytc0cfrhr5wgshsq8282awpavfahc",
+      "contact_thirdparty": true,
+      "contact_uuid": "258b8c23-48c0-4916-bba9-0dd47bcdd7cf",
+      "network": "bitcoin",
+      "vasp_uuid": "48feffe5-a5d0-44fe-bf4c-734e7d721249"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/json"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/travel_rule/contacts/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "description": "Cold wallet owner",
+       "id": "258b8c23-48c0-4916-bba9-0dd47bcdd7cf",
+       "retail_info": {
+        "country": "AU",
+        "date_of_birth": "1990-01-31",
+        "first_name": "John",
+        "last_name": "Doe"
+       }
+      }
+     ],
+     "headers": {},
+     "queryString": "page=1&per_page=10"
+    }
+   ],
+   "POST": [
+    {
+     "bodyParams": "description=Cold+wallet+owner&retail_info=%7B%22country%22%3A%22AU%22%2C%22date_of_birth%22%3A%221990-01-31%22%2C%22first_name%22%3A%22John%22%2C%22last_name%22%3A%22Doe%22%7D",
+     "data": {
+      "description": "Cold wallet owner",
+      "id": "258b8c23-48c0-4916-bba9-0dd47bcdd7cf",
+      "retail_info": {
+       "country": "AU",
+       "date_of_birth": "1990-01-31",
+       "first_name": "John",
+       "last_name": "Doe"
+      }
+     },
+     "headers": {
+      "Content-Type": [
+       "application/json"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/travel_rule/contacts/258b8c23-48c0-4916-bba9-0dd47bcdd7cf/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "description": "Cold wallet owner",
+      "id": "258b8c23-48c0-4916-bba9-0dd47bcdd7cf",
+      "retail_info": {
+       "country": "AU",
+       "date_of_birth": "1990-01-31",
+       "first_name": "John",
+       "last_name": "Doe"
+      }
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/travel_rule/satoshi_test/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "amount": 1.234e-05,
+       "currency": "BTC",
+       "deposit_address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+       "expires": 1759995000,
+       "id": "6f1c2a4e-7b3d-4e5f-9a8b-1c2d3e4f5a6b",
+       "network": "bitcoin",
+       "status": "pending",
+       "user_address": "bc1qk0jareu4jytc0cfrhr5wgshsq8282awpavfahc"
+      }
+     ],
+     "headers": {},
+     "queryString": "network=bitcoin&status=pending"
+    }
+   ],
+   "POST": [
+    {
+     "bodyParams": "address=bc1qk0jareu4jytc0cfrhr5wgshsq8282awpavfahc&currency=BTC&network=bitcoin",
+     "data": {
+      "amount": 1.234e-05,
+      "currency": "BTC",
+      "deposit_address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+      "expires": 1759995000,
+      "id": "6f1c2a4e-7b3d-4e5f-9a8b-1c2d3e4f5a6b",
+      "network": "bitcoin",
+      "status": "pending",
+      "user_address": "bc1qk0jareu4jytc0cfrhr5wgshsq8282awpavfahc"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/json"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/travel_rule/satoshi_test/6f1c2a4e-7b3d-4e5f-9a8b-1c2d3e4f5a6b/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "amount": 1.234e-05,
+      "currency": "BTC",
+      "deposit_address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+      "expires": 1759995000,
+      "id": "6f1c2a4e-7b3d-4e5f-9a8b-1c2d3e4f5a6b",
+      "network": "bitcoin",
+      "status": "pending",
+      "user_address": "bc1qk0jareu4jytc0cfrhr5wgshsq8282awpavfahc"
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/travel_rule/utxo/xpub_registrations/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": [
+      {
+       "activated_at": null,
+       "created_at": "2026-05-13T10:00:00Z",
+       "id": "9e8d7c6b-5a4f-4e3d-8c2b-1a0f9e8d7c6b",
+       "label": "btc cold wallet",
+       "network": "bitcoin",
+       "proof": {
+        "id": "6f1c2a4e-7b3d-4e5f-9a8b-1c2d3e4f5a6b",
+        "method": "satoshi_test"
+       },
+       "revoked_at": null,
+       "status": "PENDING"
+      }
+     ],
+     "headers": {},
+     "queryString": "limit=10&network=bitcoin"
+    }
+   ],
+   "POST": [
+    {
+     "bodyParams": "extended_public_key=xpub6CUGRUonZSQ4TWtTMmzXdrXDtypWKiKrhko4egpiMZbpiaQL2jkwSB1icqYh2cfDfVxdx4df189oLKnC5fSwqPfgyP3hooxujYzAu3fDVmz&label=btc+cold+wallet&network=bitcoin",
+     "data": {
+      "activated_at": null,
+      "created_at": "2026-05-13T10:00:00Z",
+      "id": "9e8d7c6b-5a4f-4e3d-8c2b-1a0f9e8d7c6b",
+      "label": "btc cold wallet",
+      "network": "bitcoin",
+      "proof": {
+       "id": "6f1c2a4e-7b3d-4e5f-9a8b-1c2d3e4f5a6b",
+       "method": "satoshi_test"
+      },
+      "revoked_at": null,
+      "status": "PENDING"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/json"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/travel_rule/utxo/xpub_registrations/9e8d7c6b-5a4f-4e3d-8c2b-1a0f9e8d7c6b/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "activated_at": "2026-05-14T10:00:00Z",
+      "created_at": "2026-05-13T10:00:00Z",
+      "id": "9e8d7c6b-5a4f-4e3d-8c2b-1a0f9e8d7c6b",
+      "label": "btc cold wallet",
+      "network": "bitcoin",
+      "proof": {
+       "id": "6f1c2a4e-7b3d-4e5f-9a8b-1c2d3e4f5a6b",
+       "method": "satoshi_test"
+      },
+      "revoked_at": null,
+      "status": "ACTIVE"
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/travel_rule/utxo/xpub_registrations/9e8d7c6b-5a4f-4e3d-8c2b-1a0f9e8d7c6b/revoke/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "id": "9e8d7c6b-5a4f-4e3d-8c2b-1a0f9e8d7c6b",
+      "status": "REVOKED"
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/travel_rule/vasps/": {
+   "GET": [
+    {
+     "bodyParams": "",
+     "data": {
+      "data": [
+       {
+        "name": "Payco",
+        "uuid": "48feffe5-a5d0-44fe-bf4c-734e7d721249"
+       },
+       {
+        "name": "V-Bank AG (DE)",
+        "uuid": "3b21f525-d47c-4514-b575-c3c0eb0846a4"
+       },
+       {
+        "name": "Bitpace",
+        "uuid": "0a0ab6c6-3e85-4cb5-b182-ddc7adc3bc19"
+       }
+      ],
+      "pagination": {
+       "count": 1204,
+       "page": 1,
+       "size": 3
+      }
+     },
+     "headers": {},
+     "queryString": "page=1&per_page=3"
+    }
+   ]
+  },
+  "/api/v2/user_transactions/": {
+   "POST": [
+    {
+     "bodyParams": "limit=1000&sort=asc",
+     "data": [
+      {
+       "btc": "0.10000000",
+       "btc_usd": 20000.0,
+       "datetime": "2022-03-01 10:54:53.849000",
+       "eur": 0.0,
+       "fee": "8.00",
+       "id": 50197020,
+       "order_id": 1458532827766784,
+       "type": "2",
+       "usd": "-2000.00"
+      },
+      {
+       "btc": "0.10000000",
+       "btc_usd": "20100.00",
+       "datetime": "2022-03-01 10:55:53",
+       "eur": 0.0,
+       "fee": "8.04",
+       "id": 50197021,
+       "order_id": 1458532827766784,
+       "type": "2",
+       "usd": "-2010.00"
+      },
+      {
+       "datetime": "2022-03-02 11:00:00",
+       "eth": "-0.05000000",
+       "eth_usd": 2000.0,
+       "fee": "0.25",
+       "id": 50197022,
+       "order_id": 1458532827766790,
+       "self_trade": true,
+       "self_trade_order_id": 1458532827766791,
+       "type": "2",
+       "usd": "99.75"
+      },
+      {
+       "btc_usd": "0.00",
+       "datetime": "2022-03-03 12:00:00",
+       "fee": "0.00",
+       "id": 50197023,
+       "type": "0",
+       "usd": "1000.00"
+      }
+     ],
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/user_transactions/btcusd/": {
+   "POST": [
+    {
+     "bodyParams": "limit=10&sort=desc",
+     "data": [
+      {
+       "btc": "0.10000000",
+       "btc_usd": 20000.0,
+       "datetime": "2022-03-01 10:54:53.849000",
+       "eur": 0.0,
+       "fee": "8.00",
+       "id": 50197020,
+       "order_id": 1458532827766784,
+       "type": "2",
+       "usd": "-2000.00"
+      },
+      {
+       "btc": "0.10000000",
+       "btc_usd": "20100.00",
+       "datetime": "2022-03-01 10:55:53",
+       "eur": 0.0,
+       "fee": "8.04",
+       "id": 50197021,
+       "order_id": 1458532827766784,
+       "type": "2",
+       "usd": "-2010.00"
+      }
+     ],
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/websockets_token/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "token": "vRQqHEFoxp23seihJnbhPGt0lgBG5EFe",
+      "user_id": 314159,
+      "valid_sec": 60
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/withdrawal-requests/": {
+   "POST": [
+    {
+     "bodyParams": "limit=1000&offset=0&timedelta=50000000",
+     "data": [
+      {
+       "address": "bc1qk0jareu4jytc0cfrhr5wgshsq8282awpavfahc",
+       "amount": "0.00006000",
+       "currency": "BTC",
+       "datetime": "2022-01-31 16:07:32",
+       "id": 1,
+       "network": "bitcoin",
+       "status": 2,
+       "transaction_id": "NsOeFbQhRnpGzNIThWGBTkQwRJqTNOGPVhYavrVyMfkAyMUmIlUpFIwGTzSvpeOP",
+       "txid": 1,
+       "type": 1
+      },
+      {
+       "address": "",
+       "amount": "100.00",
+       "currency": "EUR",
+       "datetime": "2022-02-01 09:00:00",
+       "id": 2,
+       "status": 0,
+       "transaction_id": null,
+       "txid": 2,
+       "type": 0
+      }
+     ],
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    },
+    {
+     "bodyParams": "limit=10&offset=0&timedelta=86400",
+     "data": [
+      {
+       "address": "bc1qk0jareu4jytc0cfrhr5wgshsq8282awpavfahc",
+       "amount": "0.00006000",
+       "currency": "BTC",
+       "datetime": "2022-01-31 16:07:32",
+       "id": 1,
+       "network": "bitcoin",
+       "status": 2,
+       "transaction_id": "NsOeFbQhRnpGzNIThWGBTkQwRJqTNOGPVhYavrVyMfkAyMUmIlUpFIwGTzSvpeOP",
+       "txid": 1,
+       "type": 1
+      }
+     ],
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/withdrawal/cancel/": {
+   "POST": [
+    {
+     "bodyParams": "id=1",
+     "data": {
+      "account_currency": "EUR",
+      "amount": 100,
+      "currency": "EUR",
+      "id": "1",
+      "type": "EU bank transfer (SEPA)"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/withdrawal/open/": {
+   "POST": [
+    {
+     "bodyParams": "account_currency=EUR&address=123+Fake+St&amount=10&bic=CTBAAU2S&city=Tarry+Town&comment=WITHDRAW+IT+ALL&country=AU&iban=IT60X0542811101000000123456&name=Satoshi+Nakamoto&postal_code=2088&type=sepa",
+     "data": {
+      "withdrawal_id": 1
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    },
+    {
+     "bodyParams": "account_currency=USD&address=123+Fake+St&amount=50&bank_address=123+Fake+St&bank_city=Tarry+Town&bank_country=AU&bank_name=Federal+Reserve+Bank&bank_postal_code=2088&bic=CTBAAU2S&city=Tarry+Town&comment=WITHDRAW+IT+ALL&country=AU&currency=USD&iban=IT60X0542811101000000123456&name=Satoshi+Nakamoto&postal_code=2088&type=international",
+     "data": {
+      "withdrawal_id": 2
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/withdrawal/status/": {
+   "POST": [
+    {
+     "bodyParams": "id=1",
+     "data": {
+      "status": "Waiting to be processed"
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/xlm_address/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "address": "GAHK7EEG2WWHVKDNT4CEQFZGKF2LGDSW2IVM4S5DP42RBW3K6BTODB4A",
+      "memo_id": "299576079"
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/xlm_withdrawal/": {
+   "POST": [
+    {
+     "bodyParams": "address=GAHK7EEG2WWHVKDNT4CEQFZGKF2LGDSW2IVM4S5DP42RBW3K6BTODB4A&amount=20&memo_id=12345",
+     "data": {
+      "id": 5
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/xrp_address/": {
+   "POST": [
+    {
+     "bodyParams": "",
+     "data": {
+      "address": "rvYAfWj5gh67oV6fW32ZzP3Aw4Eubs59B",
+      "destination_tag": 89473951
+     },
+     "headers": {},
+     "queryString": ""
+    }
+   ]
+  },
+  "/api/v2/xrp_withdrawal/": {
+   "POST": [
+    {
+     "bodyParams": "address=rvYAfWj5gh67oV6fW32ZzP3Aw4Eubs59B&amount=20&destination_tag=12345",
+     "data": {
+      "id": 4
+     },
+     "headers": {
+      "Content-Type": [
+       "application/x-www-form-urlencoded"
+      ]
+     },
+     "queryString": ""
+    }
+   ]
+  }
+ }
+}
